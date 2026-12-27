@@ -56,7 +56,9 @@ article figure img {
 /* MyST include sia MathML sia HTML. Sui browser con supporto nativo
    usiamo il primo anche se il foglio di stile remoto di KaTeX manca. */
 @supports (math-style: normal) {
-  article .katex .katex-html {
+  /* KaTeX usa un selettore più specifico per le formule su riga propria. */
+  article .katex .katex-html,
+  article .katex-display > .katex > .katex-html {
     display: none;
   }
   article .katex .katex-mathml {
