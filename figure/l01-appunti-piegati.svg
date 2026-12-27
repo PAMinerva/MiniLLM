@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 616 385"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42">
+  <title id="titolo">Il foglio ripiegato all'indietro</title>
+  <desc id="descrizione">La piega nasconde il messaggio, le istruzioni e l'elenco dei luoghi. Resta la tabella Dopo «alle». La parola otto compare una volta, la parola nove due volte.</desc>
+  <defs>
+    <linearGradient id="bordo" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#dfdace"/>
+      <stop offset=".4" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fffefa"/>
+    </linearGradient>
+  </defs>
+  <g id="foglio" aria-hidden="true">
+    <rect width="616" height="385" rx="13" fill="#fcf9f1"/>
+    <g id="retro" transform="rotate(-5 13 68)">
+      <path d="M17 81 L551 110 V364 Q551 370 545 370 H23 Q17 370 17 364Z" fill="#e1dccd"/>
+      <path d="M13 68 L538 91 Q547 91 547 102 V359 Q547 365 541 365 H19 Q13 365 13 359Z"
+            fill="#efeade" stroke="#bbb5a9" stroke-width="1.6"/>
+      <path d="M14 297 H546 M14 341 H546" stroke="#c6d3d4" stroke-width="1.5"/>
+      <path d="M49 70 V364" stroke="#dfb9aa" stroke-width="1.6"/>
+      <circle cx="30" cy="339" r="7" fill="#fcf9f1" stroke="#c1bdb3" stroke-width="1.5"/>
+    </g>
+    <path d="M20 85 L554 59 V320 Q554 327 547 327 H41 Z" fill="#8d8370" opacity=".19"/>
+    <path d="M13 68 L539 45 Q547 45 547 55 V310 Q547 316 541 316 H19 Q13 316 13 310Z"
+          fill="#fffefa" stroke="#bdb8ac" stroke-width="1.6" stroke-linejoin="round"/>
+    <g id="piega" transform="translate(13 68) rotate(-2.5)">
+      <path d="M0 0 H526 Q534 0 534 10 L533 18 H0Z" fill="url(#bordo)"/>
+      <path d="M0 0 H526 Q534 0 534 10" fill="none" stroke="#a9a394" stroke-width="1.8"/>
+    </g>
+    <path d="M14 114 H546" stroke="#c8dce2" stroke-width="1.4"/>
+    <path d="M49 68 V315" stroke="#e1a795" stroke-width="1.6"/>
+    <g fill="#e8e3d8" stroke="#c1bdb3" stroke-width="1.5">
+      <circle cx="30" cy="101" r="7"/><circle cx="30" cy="277" r="7"/>
+    </g>
+    <g id="verso-della-piega" fill="none" stroke="#315361" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M501 87 C501 14 560 -9 584 44"/>
+      <path d="M584 44 Q592 63 586 89" stroke-dasharray="6 8"/>
+      <path d="M575 76 L586 91 601 80"/>
+    </g>
+  </g>
+  <g transform="translate(0 -126)">
+    <g id="tabella">
+      <text x="66" y="231" font-weight="700" font-size="25" fill="#006962">Dopo «alle»</text>
+      <rect x="66" y="252" width="455" height="164" fill="#fff" rx="6"/>
+      <path d="M66 303 V259 Q66 252 73 252 H514 Q521 252 521 259 V303Z" fill="#e9f1f2"/>
+      <g fill="none" stroke="#527180" stroke-width="1.8">
+        <rect x="66" y="252" width="455" height="164" rx="6"/>
+        <path d="M66 303 H521 M66 360 H521 M263 252 V416"/>
+      </g>
+      <g text-anchor="middle" font-weight="700">
+        <g font-size="24">
+          <text x="164" y="286">Parola</text>
+          <text x="392" y="286">Occorrenze</text>
+        </g>
+        <g font-size="27" fill="#963908">
+          <text x="164" y="341">otto</text>
+          <text x="392" y="341">1</text>
+        </g>
+        <g font-size="27" fill="#09633b">
+          <text x="164" y="398">nove</text>
+          <text x="392" y="398">2</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

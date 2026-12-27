@@ -1,0 +1,75 @@
+/* Nel sommario solo le voci con una pagina sono collegamenti. */
+.myst-toc .collapsible-content .myst-toc-item {
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.myst-toc .collapsible-content div.myst-toc-item[title] {
+  margin-block: 0;
+  padding-block: 0.3125rem;
+  border-radius: 0;
+  border-inline-start: 2px solid rgb(128 145 165 / 40%);
+  background: transparent;
+  color: color-mix(in srgb, currentColor 74%, transparent);
+  font-size: 0.875rem;
+  cursor: default;
+}
+
+.myst-toc .collapsible-content a.myst-toc-item {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Sugli schermi stretti l'indice della presentazione precede il testo. */
+@media (max-width: 63.99rem) {
+  .myst-outline-list:has(a[href="#parte-1"]) {
+    max-height: min(14rem, 36vh);
+    overflow-y: auto;
+  }
+}
+
+/* I percorsi e i nomi C++ lunghi devono andare a capo anche nei riquadri. */
+article :not(pre) > code {
+  overflow-wrap: anywhere;
+}
+
+article figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Il simbolo ¶ del tema viene traslato oltre il margine dei titoli lunghi. */
+@media (max-width: 48rem) {
+  article :is(h2, h3, h4, h5, h6) {
+    padding-inline-end: 1.15em;
+    overflow-wrap: anywhere;
+  }
+  article .heading-text + a[href^="#"] {
+    position: absolute;
+    inset-inline-end: 0;
+    width: 1em;
+    transform: none;
+    translate: none;
+  }
+}
+
+/* MyST include sia MathML sia HTML. Sui browser con supporto nativo
+   usiamo il primo anche se il foglio di stile remoto di KaTeX manca. */
+@supports (math-style: normal) {
+  article .katex .katex-html {
+    display: none;
+  }
+  article .katex .katex-mathml {
+    position: static;
+    clip: auto;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    padding: 0;
+  }
+  article .katex-display .katex-mathml {
+    display: block;
+    min-width: max-content;
+    padding-block: 0.3em;
+  }
+}

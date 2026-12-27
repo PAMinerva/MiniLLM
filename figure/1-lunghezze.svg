@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="339" viewBox="0 0 640 226" role="img" aria-labelledby="titre descr">
+  <title id="titre">Sette byte per tre simboli</title>
+  <desc id="descr">Un byte per A, due per é e quattro per la faccina.</desc>
+  <rect x="0" y="0" width="640" height="226" rx="12" fill="#fcf9f1" stroke="none" stroke-width="1.6" />
+  <rect x="38" y="120" width="72" height="48" rx="5" fill="#142f42" stroke="none" stroke-width="1.6" />
+  <text x="74" y="152" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">65</text>
+  <text x="74" y="198" fill="#465e6a" font-family="DejaVu Sans Mono,monospace" font-size="16" font-weight="700" text-anchor="middle">0</text>
+  <rect x="120" y="120" width="72" height="48" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="156" y="152" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">195</text>
+  <text x="156" y="198" fill="#465e6a" font-family="DejaVu Sans Mono,monospace" font-size="16" font-weight="700" text-anchor="middle">1</text>
+  <rect x="202" y="120" width="72" height="48" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="238" y="152" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">169</text>
+  <text x="238" y="198" fill="#465e6a" font-family="DejaVu Sans Mono,monospace" font-size="16" font-weight="700" text-anchor="middle">2</text>
+  <rect x="284" y="120" width="72" height="48" rx="5" fill="#ffe3bf" stroke="none" stroke-width="1.6" />
+  <text x="320" y="152" fill="#a13e0b" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">240</text>
+  <text x="320" y="198" fill="#465e6a" font-family="DejaVu Sans Mono,monospace" font-size="16" font-weight="700" text-anchor="middle">3</text>
+  <rect x="366" y="120" width="72" height="48" rx="5" fill="#ffe3bf" stroke="none" stroke-width="1.6" />
+  <text x="402" y="152" fill="#a13e0b" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">159</text>
+  <text x="402" y="198" fill="#465e6a" font-family="DejaVu Sans Mono,monospace" font-size="16" font-weight="700" text-anchor="middle">4</text>
+  <rect x="448" y="120" width="72" height="48" rx="5" fill="#ffe3bf" stroke="none" stroke-width="1.6" />
+  <text x="484" y="152" fill="#a13e0b" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">153</text>
+  <text x="484" y="198" fill="#465e6a" font-family="DejaVu Sans Mono,monospace" font-size="16" font-weight="700" text-anchor="middle">5</text>
+  <rect x="530" y="120" width="72" height="48" rx="5" fill="#ffe3bf" stroke="none" stroke-width="1.6" />
+  <text x="566" y="152" fill="#a13e0b" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">130</text>
+  <text x="566" y="198" fill="#465e6a" font-family="DejaVu Sans Mono,monospace" font-size="16" font-weight="700" text-anchor="middle">6</text>
+  <text x="74" y="57" fill="#142f42" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" font-weight="700" text-anchor="middle">A</text>
+  <text x="197" y="57" fill="#006962" font-family="DejaVu Sans,Arial,sans-serif" font-size="34" font-weight="700" text-anchor="middle">é</text>
+  <circle cx="443" cy="45" r="21" fill="#142f42"/>
+  <circle cx="443" cy="45" r="19" fill="#efb049"/>
+  <circle cx="436" cy="41" r="2.1" fill="#142f42"/>
+  <circle cx="450" cy="41" r="2.1" fill="#142f42"/>
+  <path d="M434 48 q9 12 18 0" stroke="#142f42" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="74" y1="76" x2="74" y2="92" stroke="#142f42" stroke-width="1.6" stroke-linecap="round" />
+  <path d="M41 105 V92 H107 V105" stroke="#142f42" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="197" y1="76" x2="197" y2="92" stroke="#006962" stroke-width="1.6" stroke-linecap="round" />
+  <path d="M123 105 V92 H271 V105" stroke="#006962" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="443" y1="76" x2="443" y2="92" stroke="#a13e0b" stroke-width="1.6" stroke-linecap="round" />
+  <path d="M287 105 V92 H599 V105" stroke="#a13e0b" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

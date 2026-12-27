@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="780" viewBox="0 0 560 455"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42">
+  <title id="titolo">Lo stesso foglio dopo il conteggio</title>
+  <desc id="descrizione">Sotto le tre annotazioni, scuola e otto, museo e nove, piscina e nove, è stata aggiunta la tabella Dopo «alle». La riga di otto indica una occorrenza. La riga di nove ne indica due.</desc>
+  <g id="foglio" aria-hidden="true">
+    <rect width="560" height="455" rx="13" fill="#fcf9f1"/>
+    <rect x="17" y="14" width="532" height="433" rx="6" fill="#e1dccd"/>
+    <rect x="13" y="10" width="534" height="432" rx="6" fill="#fffefa" stroke="#cec9bd" stroke-width="1.5"/>
+    <path d="M14 64 H546 M14 108 H546 M14 152 H546 M14 196 H546 M14 240 H546" stroke="#c8dce2" stroke-width="1.4"/>
+    <path d="M49 11 V441" stroke="#e1a795" stroke-width="1.6"/>
+    <g fill="#f3efe3" stroke="#c1bdb3" stroke-width="1.5">
+      <circle cx="30" cy="51" r="7"/><circle cx="30" cy="227" r="7"/><circle cx="30" cy="403" r="7"/>
+    </g>
+  </g>
+  <g id="elenco" transform="translate(0 55)">
+    <text x="66" y="0" font-weight="700" font-size="25" fill="#006962">Dagli avvisi</text>
+    <g font-size="26">
+      <text x="67" y="44">scuola</text>
+      <text x="67" y="88">museo</text>
+      <text x="67" y="132">piscina</text>
+    </g>
+    <g stroke="#64818b" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M197 35 H252 M244 28 L252 35 244 42"/>
+      <path d="M197 79 H252 M244 72 L252 79 244 86"/>
+      <path d="M197 123 H252 M244 116 L252 123 244 130"/>
+    </g>
+    <g font-weight="700" font-size="26">
+      <path d="M280 24 L369 21 371 47 279 49Z" fill="#ffe3bf"/>
+      <path d="M280 68 L374 65 375 91 279 93Z M280 111 L374 110 375 135 279 137Z" fill="#d6f2e0"/>
+      <text x="293" y="44" fill="#963908">otto</text>
+      <text x="293" y="88" fill="#09633b">nove</text>
+      <text x="293" y="132" fill="#09633b">nove</text>
+    </g>
+  </g>
+  <g id="tabella">
+    <text x="66" y="231" font-weight="700" font-size="25" fill="#006962">Dopo «alle»</text>
+    <rect x="66" y="252" width="455" height="164" fill="#fff" rx="6"/>
+    <path d="M66 303 V259 Q66 252 73 252 H514 Q521 252 521 259 V303Z" fill="#e9f1f2"/>
+    <g fill="none" stroke="#527180" stroke-width="1.8">
+      <rect x="66" y="252" width="455" height="164" rx="6"/>
+      <path d="M66 303 H521 M66 360 H521 M263 252 V416"/>
+    </g>
+    <g text-anchor="middle" font-weight="700">
+      <g font-size="24">
+        <text x="164" y="286">Parola</text>
+        <text x="392" y="286">Occorrenze</text>
+      </g>
+      <g font-size="27" fill="#963908">
+        <text x="164" y="341">otto</text>
+        <text x="392" y="341">1</text>
+      </g>
+      <g font-size="27" fill="#09633b">
+        <text x="164" y="398">nove</text>
+        <text x="392" y="398">2</text>
+      </g>
+    </g>
+  </g>
+</svg>

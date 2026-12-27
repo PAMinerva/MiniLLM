@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="333" viewBox="0 0 640 222" role="img" aria-labelledby="titre descr">
+  <title id="titre">Due gruppi da quattro bit</title>
+  <desc id="descr">1100 vale 12, che in base sedici è C. 0011 vale 3.</desc>
+  <rect x="0" y="0" width="640" height="222" rx="12" fill="#fcf9f1" stroke="none" stroke-width="1.6" />
+  <rect x="42.465" y="24" width="56.07" height="46" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="70.5" y="54" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">1</text>
+  <rect x="105.465" y="24" width="56.07" height="46" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="133.5" y="54" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">1</text>
+  <rect x="168.465" y="24" width="56.07" height="46" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="196.5" y="54" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">0</text>
+  <rect x="231.465" y="24" width="56.07" height="46" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="259.5" y="54" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">0</text>
+  <path d="M46 82 v10 h238 v-10" stroke="#006962" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="165" y1="92" x2="165" y2="107" stroke="#006962" stroke-width="1.6" stroke-linecap="round" />
+  <text x="165" y="135" fill="#006962" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="middle">12 in decimale</text>
+  <rect x="132" y="157.5" width="66" height="43" rx="5" fill="#006962" stroke="none" stroke-width="1.6" />
+  <text x="165" y="187" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">C</text>
+  <rect x="352.465" y="24" width="56.07" height="46" rx="5" fill="#ffe3bf" stroke="none" stroke-width="1.6" />
+  <text x="380.5" y="54" fill="#a13e0b" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">0</text>
+  <rect x="415.465" y="24" width="56.07" height="46" rx="5" fill="#ffe3bf" stroke="none" stroke-width="1.6" />
+  <text x="443.5" y="54" fill="#a13e0b" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">0</text>
+  <rect x="478.465" y="24" width="56.07" height="46" rx="5" fill="#ffe3bf" stroke="none" stroke-width="1.6" />
+  <text x="506.5" y="54" fill="#a13e0b" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">1</text>
+  <rect x="541.465" y="24" width="56.07" height="46" rx="5" fill="#ffe3bf" stroke="none" stroke-width="1.6" />
+  <text x="569.5" y="54" fill="#a13e0b" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">1</text>
+  <path d="M356 82 v10 h238 v-10" stroke="#a13e0b" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="475" y1="92" x2="475" y2="107" stroke="#a13e0b" stroke-width="1.6" stroke-linecap="round" />
+  <text x="475" y="135" fill="#a13e0b" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="middle">3 in decimale</text>
+  <rect x="442" y="157.5" width="66" height="43" rx="5" fill="#a13e0b" stroke="none" stroke-width="1.6" />
+  <text x="475" y="187" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">3</text>
+  <line x1="320" y1="27" x2="320" y2="201" stroke="#b7c8ca" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 7"/>
+</svg>

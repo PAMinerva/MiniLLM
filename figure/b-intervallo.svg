@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 640 200" role="img" aria-labelledby="titre descr">
+  <title id="titre">Numero di posti e ultimo indice</title>
+  <desc id="descr">Due bit corrispondono ai valori da 0 a 3. Otto bit ai valori da 0 a 255.</desc>
+  <rect x="0" y="0" width="640" height="200" rx="12" fill="#fcf9f1" stroke="none" stroke-width="1.6" />
+  <text x="25" y="53" fill="#142f42" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="start">2 bit</text>
+  <text x="25" y="78" fill="#465e6a" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="550" text-anchor="start">4 valori</text>
+  <rect x="142.5" y="35" width="69" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="177" y="65" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">0</text>
+  <rect x="220.5" y="35" width="69" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="255" y="65" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">1</text>
+  <rect x="298.5" y="35" width="69" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="333" y="65" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">2</text>
+  <rect x="376.5" y="35" width="69" height="46" rx="5" fill="#006962" stroke="none" stroke-width="1.6" />
+  <text x="411" y="65" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">3</text>
+  <text x="25" y="138" fill="#142f42" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="start">8 bit</text>
+  <text x="25" y="163" fill="#465e6a" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="550" text-anchor="start">256 valori</text>
+  <rect x="142.5" y="120" width="69" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="177" y="150" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">0</text>
+  <rect x="220.5" y="120" width="69" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="255" y="150" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">1</text>
+  <rect x="298.5" y="120" width="69" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="333" y="150" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">2</text>
+  <text x="411" y="150" fill="#465e6a" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">…</text>
+  <rect x="454.5" y="120" width="69" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="489" y="150" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">254</text>
+  <rect x="532.5" y="120" width="69" height="46" rx="5" fill="#006962" stroke="none" stroke-width="1.6" />
+  <text x="567" y="150" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">255</text>
+</svg>

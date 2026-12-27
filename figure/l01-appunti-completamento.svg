@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="456" viewBox="0 0 560 266"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42">
+  <title id="titolo">Il messaggio sul foglio prima e dopo il suggerimento</title>
+  <desc id="descrizione">Prima si legge «La biblioteca apre alle». Dopo si legge «La biblioteca apre alle nove». La parola «alle» resta sottolineata e la parola aggiunta, «nove», è evidenziata in verde.</desc>
+  <defs>
+    <g id="foglio">
+      <rect x="17" y="4" width="532" height="73" rx="6" fill="#e1dccd"/>
+      <rect x="13" width="534" height="72" rx="6" fill="#fffefa" stroke="#cec9bd" stroke-width="1.5"/>
+      <path d="M14 54 H546" stroke="#c8dce2" stroke-width="1.4"/>
+      <path d="M49 1 V71" stroke="#e1a795" stroke-width="1.6"/>
+      <circle cx="30" cy="41" r="7" fill="#f3efe3" stroke="#c1bdb3" stroke-width="1.5"/>
+      <text x="66" y="45" font-size="29">La biblioteca apre <tspan x="335" font-weight="700" fill="#006962">alle</tspan></text>
+      <path d="M334 50 Q361 52 397 49" stroke="#006962" stroke-width="3" stroke-linecap="round" fill="none"/>
+    </g>
+  </defs>
+  <rect width="560" height="266" rx="13" fill="#fcf9f1"/>
+  <g id="prima">
+    <text x="18" y="32" font-weight="700" font-size="25">Prima</text>
+    <use href="#foglio" y="44"/>
+  </g>
+  <g id="dopo">
+    <text x="18" y="161" font-weight="700" font-size="25">Dopo</text>
+    <use href="#foglio" y="173"/>
+    <path d="M405 191 L501 188 503 222 403 224Z" fill="#d6f2e0"/>
+    <text x="413" y="218" font-size="29" font-weight="700" fill="#09633b">nove</text>
+  </g>
+</svg>

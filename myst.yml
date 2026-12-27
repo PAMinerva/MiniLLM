@@ -1,0 +1,519 @@
+version: 1
+site:
+  template: book-theme
+  options:
+    logo_text: MiniLLM
+    style: minillm.css
+    outline_maxdepth: 3
+project:
+  id: 05a47d35-07a4-42a6-a159-adc0b2946ec6
+  title: MiniLLM
+  short_title: Presentazione del corso
+  description: Un tutorial illustrato per costruire MiniLLM con Python e PyTorch, dai primi conteggi a un assistente capace di conversare, consultare documenti e usare strumenti.
+  toc:
+    - file: presentazione.md
+      title: Presentazione del corso
+    # I titoli con children: [] sono testo. Quando esiste una pagina,
+    # sostituire children: [] con file: e il percorso della pagina.
+    - title: Lezioni
+      children:
+        - title: I · Fondamenti di machine learning
+          children:
+            - title: Modulo 1 · Introduzione e terminologia
+              children:
+                - file: lezione-01.md
+                  title: Lezione 1 · Intelligenza artificiale, machine learning e deep learning
+                - title: Lezione 2 · Che cos'è un modello e cosa significa apprendere
+                  children: []
+                - title: Lezione 3 · Dati, esempi e obiettivi
+                  children: []
+                - title: Lezione 4 · Apprendimento supervisionato, non supervisionato e auto-supervisionato
+                  children: []
+                - title: Lezione 5 · Parametri e iperparametri
+                  children: []
+                - title: Lezione 6 · Addestramento, validazione, test e inferenza
+                  children: []
+                - title: Lezione 7 · Batch, iterazioni ed epoche
+                  children: []
+                - title: Lezione 8 · Generalizzazione, overfitting e underfitting
+                  children: []
+            - title: Modulo 2 · Il primo modello che apprende
+              children:
+                - title: Lezione 9 · Previsioni basate sui dati e sui conteggi
+                  children: []
+                - title: Lezione 10 · Il primo modello statistico
+                  children: []
+                - title: Lezione 11 · Regressione lineare
+                  children: []
+                - title: Lezione 12 · Come misurare l'errore di una previsione
+                  children: []
+                - title: Lezione 13 · Funzioni di perdita
+                  children: []
+                - title: Lezione 14 · Derivate e ottimizzazione
+                  children: []
+                - title: Lezione 15 · Discesa del gradiente
+                  children: []
+                - title: Lezione 16 · Passo di apprendimento e convergenza
+                  children: []
+                - title: Lezione 17 · Addestramento completo in Python
+                  children: []
+                - file: milestone-0.md
+                  title: La lettera successiva (C++ facoltativo)
+        - title: II · Reti neurali e deep learning
+          children:
+            - title: Modulo 3 · Reti neurali e differenziazione automatica
+              children:
+                - title: Lezione 18 · Il neurone artificiale
+                  children: []
+                - title: Lezione 19 · Pesi e bias
+                  children: []
+                - title: Lezione 20 · Funzioni di attivazione
+                  children: []
+                - title: Lezione 21 · Strati di una rete neurale
+                  children: []
+                - title: Lezione 22 · Propagazione in avanti
+                  children: []
+                - title: Lezione 23 · Grafo computazionale
+                  children: []
+                - title: Lezione 24 · Backpropagation
+                  children: []
+                - title: Lezione 25 · Differenziazione automatica
+                  children: []
+                - title: Lezione 26 · Classificazione, softmax e cross-entropy
+                  children: []
+                - title: Lezione 27 · Una rete neurale in Python puro
+                  children: []
+            - title: Modulo 4 · Addestramento con PyTorch
+              children:
+                - title: Lezione 28 · Tensori, dimensioni e organizzazione della memoria
+                  children: []
+                - title: Lezione 29 · Operazioni tensoriali
+                  children: []
+                - title: Lezione 30 · Autograd
+                  children: []
+                - title: Lezione 31 · Strati e moduli in PyTorch
+                  children: []
+                - title: Lezione 32 · Dataset e caricamento dei dati
+                  children: []
+                - title: Lezione 33 · Ciclo di addestramento
+                  children: []
+                - title: Lezione 34 · SGD, Adam e AdamW
+                  children: []
+                - title: Lezione 35 · Regolarizzazione
+                  children: []
+                - title: Lezione 36 · Validazione e valutazione
+                  children: []
+                - title: Lezione 37 · Salvataggio e caricamento
+                  children: []
+                - title: Lezione 38 · Accelerazione GPU
+                  children: []
+        - title: III · Tokenizzazione e modelli linguistici
+          children:
+            - title: Modulo 5 · Testo e tokenizzazione
+              children:
+                - title: Dalle lettere ai token
+                  children: []
+                - title: ByteTokenizer
+                  children: []
+                - title: Raggruppamento dei byte e BPE
+                  children: []
+                - title: Token speciali
+                  children: []
+                - title: Confronto fra vocabolari
+                  children: []
+                - file: milestone-1.md
+                  title: Dal testo ai token (C++ facoltativo)
+            - title: Modulo 6 · Modelli linguistici statistici
+              children:
+                - title: Esempi di addestramento e validazione
+                  children: []
+                - title: Dai bigrammi agli n-grammi
+                  children: []
+                - title: Errore di previsione e limiti del contesto
+                  children: []
+            - title: Modulo 7 · Rappresentazioni apprese ed embedding
+              children:
+                - title: Rappresentazione dei token
+                  children: []
+                - title: Embedding e vicinanza fra parole
+                  children: []
+                - title: Posizione dei token
+                  children: []
+                - title: Previsioni per posizione
+                  children: []
+            - title: Modulo 8 · Reti ricorrenti
+              children:
+                - title: Lo stato di una rete ricorrente
+                  children: []
+                - title: GRU e LSTM
+                  children: []
+                - title: Dalla lettura alla traduzione
+                  children: []
+        - title: IV · Attenzione e Transformer
+          children:
+            - title: Modulo 9 · Meccanismi di attenzione
+              children:
+                - title: Dalla traduzione alla self-attention
+                  children: []
+                - title: Calcolo dell’attenzione su tre token
+                  children: []
+            - title: Modulo 10 · Attenzione causale e teste multiple
+              children:
+                - title: Maschera causale
+                  children: []
+                - title: Attenzione a più teste
+                  children: []
+            - title: Modulo 11 · Il blocco Transformer
+              children:
+                - title: Struttura del Transformer
+                  children: []
+                - title: Connessioni residue e normalizzazione
+                  children: []
+                - title: Funzioni di attivazione
+                  children: []
+                - title: Posizioni relative e RoPE
+                  children: []
+            - title: Modulo 12 · Generazione del testo
+              children:
+                - title: Scelta del token successivo
+                  children: []
+                - title: Ciclo di generazione e criteri di arresto
+                  children: []
+        - title: V · Preparazione dei dati e pretraining
+          children:
+            - title: Modulo 13 · Composizione del corpus
+              children:
+                - title: Raccolta e pulizia dei testi
+                  children: []
+                - title: Duplicati e separazione dei dati
+                  children: []
+            - title: Modulo 14 · Preparazione delle sequenze
+              children:
+                - title: Sequenze e confini dei documenti
+                  children: []
+                - title: Riempimento e raggruppamento delle sequenze
+                  children: []
+            - title: Modulo 15 · Budget di calcolo e pretraining
+              children:
+                - title: Stima dei costi di addestramento
+                  children: []
+                - title: Addestramento su un singolo batch
+                  children: []
+                - title: Memoria e ricalcolo delle attivazioni
+                  children: []
+                - title: Pretraining sul corpus
+                  children: []
+                - title: Salvataggio e ripresa
+                  children: []
+        - title: VI · Valutazione e interpretabilità
+          children:
+            - title: Modulo 16 · Valutazione dei modelli linguistici
+              children:
+                - title: Errore di previsione e perplessità
+                  children: []
+                - title: Prove ripetibili
+                  children: []
+                - title: Analisi degli errori
+                  children: []
+            - title: Modulo 17 · Affidabilità e calibrazione
+              children:
+                - title: Probabilità e frequenze osservate
+                  children: []
+                - title: Criteri di valutazione delle risposte
+                  children: []
+            - title: Modulo 18 · Interpretabilità e interventi sulla rete
+              children:
+                - title: Attivazioni e pesi di attenzione
+                  children: []
+                - title: Esperimenti di ablazione
+                  children: []
+        - title: VII · Fine-tuning e istruzioni
+          children:
+            - title: Modulo 19 · Istruzioni ed esempi nel contesto
+              children:
+                - title: Istruzioni ed esempi a pesi invariati
+                  children: []
+                - title: Temperatura e strategie di campionamento
+                  children: []
+            - title: Modulo 20 · Fine-tuning supervisionato e LoRA
+              children:
+                - title: Adattamento di un modello preaddestrato
+                  children: []
+                - title: Formato delle conversazioni
+                  children: []
+                - title: Fine-tuning sulle risposte
+                  children: []
+                - title: Adattatori LoRA
+                  children: []
+            - title: Modulo 21 · Chat e primo server di inferenza
+              children:
+                - title: Conversazioni nel terminale
+                  children: []
+                - title: Dal terminale al server locale
+                  children: []
+                - title: Interfaccia per i client di chat
+                  children: []
+                - title: Verifica delle risposte
+                  children: []
+        - title: VIII · Inferenza e memoria
+          children:
+            - title: Modulo 22 · Generazione e KV cache
+              children:
+                - title: Riuso di chiavi e valori
+                  children: []
+                - title: Tempi di generazione
+                  children: []
+                - title: Memoria occupata dalla cache
+                  children: []
+            - title: Modulo 23 · Riuso del prefisso
+              children:
+                - title: Prefissi comuni fra richieste
+                  children: []
+                - title: Validità della cache e isolamento dei dati
+                  children: []
+            - title: Modulo 24 · Precisione numerica e quantizzazione
+              children:
+                - title: Precisione dei calcoli
+                  children: []
+                - title: Quantizzazione dei pesi
+                  children: []
+                - title: Quantizzazione della KV cache
+                  children: []
+                - title: Adattatori e pesi quantizzati
+                  children: []
+            - title: Modulo 25 · Formati e compatibilità
+              children:
+                - title: Esportazione in GGUF
+                  children: []
+                - title: Verifica della compatibilità
+                  children: []
+                - title: Confronto fra pesi originali e quantizzati
+                  children: []
+        - title: IX · Architetture efficienti e contesti lunghi
+          children:
+            - title: Modulo 26 · Condivisione e compressione di chiavi e valori
+              children:
+                - title: Condivisione di chiavi e valori
+                  children: []
+                - title: Compressione con Multi-head Latent Attention
+                  children: []
+            - title: Modulo 27 · Mixture of Experts e previsione di più token
+              children:
+                - title: Selezione degli esperti
+                  children: []
+                - title: Bilanciamento del carico
+                  children: []
+                - title: Previsione di più token
+                  children: []
+            - title: Modulo 28 · Contesti lunghi e attenzione sparsa
+              children:
+                - title: Finestre di attenzione
+                  children: []
+                - title: Selezione dei token
+                  children: []
+                - title: Riduzione della KV cache
+                  children: []
+            - title: Modulo 29 · Lettura e verifica degli articoli di ricerca
+              children:
+                - title: Lettura e riproduzione di un esperimento
+                  children: []
+                - title: Selezione e fusione nella KV cache
+                  children: []
+                - title: Pruning della rete
+                  children: []
+        - title: X · Allineamento e apprendimento per rinforzo
+          children:
+            - title: Modulo 30 · Fondamenti dell’apprendimento per rinforzo
+              children:
+                - title: Stati, azioni e ricompense
+                  children: []
+                - title: Aggiornamento delle probabilità
+                  children: []
+                - title: Dalla singola scelta alla sequenza
+                  children: []
+            - title: Modulo 31 · Apprendimento dalle preferenze
+              children:
+                - title: Confronto fra risposte
+                  children: []
+                - title: Feedback umano e PPO
+                  children: []
+                - title: Ottimizzazione diretta delle preferenze
+                  children: []
+            - title: Modulo 32 · Limiti della ricompensa
+              children:
+                - title: Premi e comportamenti indesiderati
+                  children: []
+                - title: Verifica indipendente delle risposte
+                  children: []
+        - title: XI · Modelli di ragionamento
+          children:
+            - title: Modulo 33 · Problemi e soluzioni verificabili
+              children:
+                - title: Problemi in più passaggi
+                  children: []
+                - title: Verifica automatica delle soluzioni
+                  children: []
+                - title: Controllo dei passaggi intermedi
+                  children: []
+            - title: Modulo 34 · Calcolo aggiuntivo durante la risposta
+              children:
+                - title: Tentativi multipli e selezione delle risposte
+                  children: []
+                - title: Autocorrezione
+                  children: []
+                - title: Confronti a parità di budget
+                  children: []
+            - title: Modulo 35 · Addestramento al ragionamento
+              children:
+                - title: Dimostrazioni ed esempi verificati
+                  children: []
+                - title: Rinforzo con ricompense verificabili
+                  children: []
+            - title: Modulo 36 · Distillazione
+              children:
+                - title: Apprendimento dalle risposte di un modello
+                  children: []
+                - title: Confronto fra distribuzioni di probabilità
+                  children: []
+        - title: XII · Gestione del contesto e RAG
+          children:
+            - title: Modulo 37 · Composizione del contesto
+              children:
+                - title: Dalla cronologia al contesto
+                  children: []
+                - title: Compressione del contesto
+                  children: []
+                - title: Costo e qualità dei riassunti
+                  children: []
+            - title: Modulo 38 · Ricerca documentale
+              children:
+                - title: Preparazione dell’indice
+                  children: []
+                - title: Ricerca lessicale e semantica
+                  children: []
+                - title: Combinazione dei risultati
+                  children: []
+            - title: Modulo 39 · Generazione basata sui documenti
+              children:
+                - title: Recupero dei brani e citazione delle fonti
+                  children: []
+                - title: Controllo della risposta
+                  children: []
+                - title: Compressione dei brani recuperati
+                  children: []
+            - title: Modulo 40 · Memoria persistente
+              children:
+                - title: Cronologia e memoria persistente
+                  children: []
+                - title: Provenienza e durata delle informazioni
+                  children: []
+        - title: XIII · Agenti e uso degli strumenti
+          children:
+            - title: Modulo 41 · Risposte strutturate
+              children:
+                - title: Formato delle richieste
+                  children: []
+                - title: Generazione vincolata e convalida
+                  children: []
+            - title: Modulo 42 · Strumenti e autorizzazioni
+              children:
+                - title: Proposte del modello e autorizzazioni
+                  children: []
+                - title: Uso della calcolatrice
+                  children: []
+                - title: Strumenti tramite il server
+                  children: []
+                - title: Model Context Protocol
+                  children: []
+            - title: Modulo 43 · Flussi di lavoro e agenti
+              children:
+                - title: Sequenze di azioni e decisioni del modello
+                  children: []
+                - title: Ciclo di un agente
+                  children: []
+                - title: Gestione dei risultati e pianificazione
+                  children: []
+            - title: Modulo 44 · Valutazione delle azioni e gestione degli errori
+              children:
+                - title: Errori degli strumenti e dati mancanti
+                  children: []
+                - title: Valutazione delle azioni e dei costi
+                  children: []
+        - title: XIV · Programmazione su GPU e addestramento distribuito
+          children:
+            - title: Modulo 45 · Hardware e memoria
+              children:
+                - title: Calcoli su CPU e GPU
+                  children: []
+                - title: Trasferimenti e sincronizzazione
+                  children: []
+                - title: Spostamento della KV cache in RAM
+                  children: []
+            - title: Modulo 46 · Operazioni e kernel su GPU
+              children:
+                - title: Prodotto tra matrici
+                  children: []
+                - title: Operazioni neurali
+                  children: []
+                - title: Attenzione sulla GPU
+                  children: []
+                - title: Calcolo a blocchi
+                  children: []
+            - title: Modulo 47 · Profilazione e ottimizzazione
+              children:
+                - title: Banda di memoria e fusione di operazioni
+                  children: []
+                - title: Confronto fra PyTorch, CUDA e Triton
+                  children: []
+                - title: Tempi e memoria occupata
+                  children: []
+            - title: Modulo 48 · Addestramento distribuito
+              children:
+                - title: Aggregazione dei gradienti
+                  children: []
+                - title: Forme di parallelismo e comunicazione
+                  children: []
+                - title: Memoria per dispositivo
+                  children: []
+        - title: XV · Servizi di inferenza e affidabilità
+          children:
+            - title: Modulo 49 · Richieste concorrenti
+              children:
+                - title: Code e raggruppamento delle richieste
+                  children: []
+                - title: Gestione della cache e cancellazione
+                  children: []
+                - title: Lettura a blocchi dei testi lunghi
+                  children: []
+            - title: Modulo 50 · Decodifica avanzata
+              children:
+                - title: Decodifica speculativa
+                  children: []
+                - title: Distribuzione del servizio
+                  children: []
+                - title: Trasferimento e ricalcolo dei prefissi
+                  children: []
+            - title: Modulo 51 · Qualità del servizio
+              children:
+                - title: Scala e costi
+                  children: []
+                - title: Tempi di risposta e memoria
+                  children: []
+                - title: Affidabilità e ripristino
+                  children: []
+            - title: Modulo 52 · Progetto conclusivo
+              children:
+                - title: Dai dati alla risposta
+                  children: []
+                - title: Misura di un’ottimizzazione
+                  children: []
+                - title: Verifica con richieste simultanee
+                  children: []
+    - title: Appendici
+      children:
+        - title: Matematica
+          children:
+            - file: appendice-a.md
+            - file: appendice-b.md
+        - title: Python
+          children: []

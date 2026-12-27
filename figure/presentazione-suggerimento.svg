@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="588" viewBox="0 0 640 392"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42">
+  <title id="titolo">Quale parola è più frequente dopo «alle»?</title>
+  <desc id="descrizione">Dopo «alle» compare «otto» una volta, nell’avviso della scuola, e «nove» due volte,
+    negli avvisi del museo e della piscina. Il suggerimento è «La biblioteca apre alle nove», con «nove» in verde.</desc>
+  <rect width="640" height="392" rx="12" fill="#fcf9f1"/>
+
+  <g id="conteggi" text-anchor="middle">
+    <text x="320" y="40" font-size="24" font-weight="700">Quale parola è più frequente dopo «alle»?</text>
+    <rect x="22" y="58" width="596" height="188" rx="10" fill="#fff" stroke="#b7c8ca" stroke-width="1.6"/>
+    <path d="M23 108 V69 Q23 59 33 59 H607 Q617 59 617 69 V108Z" fill="#eaf0f1"/>
+    <path d="M22 108 H618 M22 177 H618 M174 58 V246 M418 58 V246"
+          fill="none" stroke="#b7c8ca" stroke-width="1.4"/>
+    <g font-size="23" font-weight="700">
+      <text x="98" y="91">Parola</text>
+      <text x="296" y="91">Avvisi</text>
+      <text x="518" y="91">Occorrenze</text>
+    </g>
+    <g id="conteggio-otto">
+      <rect x="45" y="121" width="106" height="42" rx="7" fill="#ffe3bf"/>
+      <text x="98" y="151" font-size="26" font-weight="700" fill="#963908">otto</text>
+      <text x="296" y="151" font-size="24">Scuola</text>
+      <text x="518" y="151" font-size="25" font-weight="700" fill="#963908">1 volta</text>
+    </g>
+    <g id="conteggio-nove">
+      <rect x="45" y="190" width="106" height="42" rx="7" fill="#d6f2e0"/>
+      <text x="98" y="220" font-size="26" font-weight="700" fill="#09633b">nove</text>
+      <text x="296" y="220" font-size="24">Museo e piscina</text>
+      <text x="518" y="220" font-size="25" font-weight="700" fill="#09633b">2 volte</text>
+    </g>
+  </g>
+
+  <g id="suggerimento" text-anchor="middle">
+    <text x="320" y="290" font-size="24" font-weight="700">Il suggerimento ottenuto</text>
+    <rect x="22" y="306" width="596" height="64" rx="10" fill="#fff" stroke="#b7c8ca" stroke-width="1.6"/>
+    <rect x="433" y="315" width="96" height="46" rx="7" fill="#d6f2e0"/>
+    <text id="frase" x="436" y="349" font-size="30" text-anchor="end">La biblioteca apre alle <tspan x="481" text-anchor="middle" font-weight="700" fill="#09633b">nove</tspan><tspan x="530" text-anchor="start">.</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="276" viewBox="0 0 640 184" role="img" aria-labelledby="titre descr">
+  <title id="titre">Andata e ritorno</title>
+  <desc id="descr">Da é agli identificatori 195 e 169 e di nuovo a é.</desc>
+  <rect x="0" y="0" width="640" height="184" rx="12" fill="#fcf9f1" stroke="none" stroke-width="1.6" />
+  <text x="78" y="42" fill="#465e6a" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="middle">Testo</text>
+  <text x="320" y="42" fill="#465e6a" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="middle">Token ID</text>
+  <text x="562" y="42" fill="#465e6a" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="middle">Testo</text>
+  <circle cx="78" cy="106" r="38" fill="#d4eee5"/>
+  <text x="78" y="118" fill="#006962" font-family="DejaVu Sans,Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle">é</text>
+  <circle cx="562" cy="106" r="38" fill="#d4eee5"/>
+  <text x="562" y="118" fill="#006962" font-family="DejaVu Sans,Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle">é</text>
+  <rect x="253" y="80" width="64" height="52" rx="5" fill="#142f42" stroke="none" stroke-width="1.6" />
+  <text x="285" y="114" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">195</text>
+  <rect x="323" y="80" width="64" height="52" rx="5" fill="#142f42" stroke="none" stroke-width="1.6" />
+  <text x="355" y="114" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">169</text>
+  <line x1="131" y1="106" x2="237" y2="106" stroke="#006962" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="237" y1="106" x2="230.17980382352397" y2="110.18149783144527" stroke="#006962" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="237" y1="106" x2="230.17980382352397" y2="101.81850216855473" stroke="#006962" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="401" y1="106" x2="508" y2="106" stroke="#006962" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="508" y1="106" x2="501.17980382352397" y2="110.18149783144527" stroke="#006962" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="508" y1="106" x2="501.17980382352397" y2="101.81850216855473" stroke="#006962" stroke-width="2.4" stroke-linecap="round" />
+  <text x="184" y="85" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="700" text-anchor="middle">encode</text>
+  <text x="455" y="85" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="700" text-anchor="middle">decode</text>
+</svg>

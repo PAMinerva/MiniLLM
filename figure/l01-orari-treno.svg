@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1056" viewBox="0 0 600 660"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42" text-anchor="middle">
+  <title id="titolo">Gli arrivi del treno. Consultare i dati e imparare dai dati</title>
+  <desc id="descrizione">Il treno è arrivato alle 8:10 lunedì, mercoledì e giovedì e alle 8:00 martedì e venerdì. A sinistra si legge l'arrivo registrato mercoledì. A destra si usano tutte le righe per prevedere l'arrivo di sabato scegliendo l'orario più frequente.</desc>
+  <rect width="600" height="660" rx="14" fill="#fcf9f1"/>
+
+  <g id="arrivi">
+    <rect x="88" y="19" width="424" height="258" rx="11" fill="#fff"/>
+    <path d="M88 67 V30 Q88 19 99 19 H501 Q512 19 512 30 V67Z" fill="#e9f1f2"/>
+    <rect x="89" y="151" width="422" height="42" fill="#ffe3bf"/>
+    <g fill="none" stroke="#b7c8ca" stroke-width="1.6">
+      <rect x="88" y="19" width="424" height="258" rx="11"/>
+      <path d="M287 19 V277 M88 67 H512 M88 109 H512 M88 151 H512 M88 193 H512 M88 235 H512"/>
+    </g>
+    <g font-size="24" font-weight="700">
+      <text x="187" y="52">Giorno</text>
+      <text x="400" y="52">Arrivo effettivo</text>
+    </g>
+    <g font-size="26">
+      <g><text x="187" y="97">Lunedì</text><text x="400" y="97">8:10</text></g>
+      <g><text x="187" y="139">Martedì</text><text x="400" y="139">8:00</text></g>
+      <g fill="#963908" font-weight="700">
+        <text x="187" y="181">Mercoledì</text><text x="400" y="181">8:10</text>
+      </g>
+      <g><text x="187" y="223">Giovedì</text><text x="400" y="223">8:10</text></g>
+      <g><text x="187" y="265">Venerdì</text><text x="400" y="265">8:00</text></g>
+    </g>
+  </g>
+
+  <g id="percorsi" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+    <g stroke="#a3420d">
+      <circle cx="88" cy="172" r="4" fill="#a3420d"/>
+      <path d="M88 172 H53 Q38 172 38 187 V284 Q38 299 53 299 H141 Q156 299 156 314 V322 M148 314 L156 322 164 314"/>
+    </g>
+    <g stroke="#006962">
+      <path d="M522 68 H534 V276 H522 M534 172 H553 Q568 172 568 187 V284 Q568 299 553 299 H459 Q444 299 444 314 V322 M436 314 L444 322 452 314"/>
+    </g>
+  </g>
+  <path d="M300 336 V636" stroke="#b7c8ca" stroke-width="1.6"/>
+
+  <g id="consultazione">
+    <text x="156" y="355" font-size="25" font-weight="700" fill="#963908">Consultare i dati</text>
+    <g font-size="24">
+      <text x="156" y="401">Leggiamo l’orario</text>
+      <text x="156" y="433">nella riga di</text>
+      <text x="156" y="465">mercoledì.</text>
+    </g>
+    <path d="M156 477 V498 M148 490 156 498 164 490" stroke="#a3420d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="26" y="510" width="260" height="132" rx="12" fill="#ffe3bf"/>
+    <g fill="#863609" font-weight="700">
+      <text x="156" y="543" font-size="24">Mercoledì</text>
+      <text x="156" y="588" font-size="39">8:10</text>
+      <text x="156" y="623" font-size="23">Dato osservato</text>
+    </g>
+  </g>
+
+  <g id="apprendimento">
+    <text x="444" y="355" font-size="25" font-weight="700" fill="#006962">Imparare dai dati</text>
+    <g font-size="24">
+      <text x="384" y="392">8:00</text><text x="496" y="392">2 volte</text>
+      <rect x="337" y="399" width="214" height="34" rx="6" fill="#d4eee5"/>
+      <g fill="#00615a" font-weight="700">
+        <text x="384" y="425">8:10</text><text x="496" y="425">3 volte</text>
+      </g>
+      <text x="444" y="463" font-size="22">L’orario più frequente</text>
+    </g>
+    <path d="M444 477 V498 M436 490 444 498 452 490" stroke="#006962" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="314" y="510" width="260" height="132" rx="12" fill="#d4eee5"/>
+    <g fill="#00615a" font-weight="700">
+      <text x="444" y="543" font-size="24">Sabato</text>
+      <text x="444" y="588" font-size="39">8:10</text>
+      <text x="444" y="623" font-size="23">Previsione</text>
+    </g>
+  </g>
+</svg>

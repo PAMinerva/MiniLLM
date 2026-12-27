@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 640 180" role="img" aria-labelledby="titre descr">
+  <title id="titre">Stesse coppie, nuovi simboli</title>
+  <desc id="descr">Il testo abacaba convertito nei sette ID del ByteTokenizer.</desc>
+  <rect x="0" y="0" width="640" height="180" rx="12" fill="#fcf9f1" stroke="none" stroke-width="1.6" />
+  <text x="22" y="52" fill="#465e6a" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" text-anchor="start">Testo</text>
+  <text x="22" y="138" fill="#465e6a" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" text-anchor="start">ID</text>
+  <rect x="85" y="25" width="62" height="44" rx="5" fill="#142f42" stroke="none" stroke-width="1.6" />
+  <text x="116" y="55" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">a</text>
+  <line x1="116" y1="77" x2="116" y2="100" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="116" y1="100" x2="111.81850216855473" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="116" y1="100" x2="120.18149783144527" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <rect x="85" y="111.5" width="62" height="43" rx="5" fill="#142f42" stroke="none" stroke-width="1.6" />
+  <text x="116" y="140" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">97</text>
+  <rect x="163" y="25" width="62" height="44" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="194" y="55" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">b</text>
+  <line x1="194" y1="77" x2="194" y2="100" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="194" y1="100" x2="189.81850216855472" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="194" y1="100" x2="198.18149783144528" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <rect x="163" y="111.5" width="62" height="43" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="194" y="140" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">98</text>
+  <rect x="241" y="25" width="62" height="44" rx="5" fill="#142f42" stroke="none" stroke-width="1.6" />
+  <text x="272" y="55" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">a</text>
+  <line x1="272" y1="77" x2="272" y2="100" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="272" y1="100" x2="267.81850216855474" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="272" y1="100" x2="276.18149783144526" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <rect x="241" y="111.5" width="62" height="43" rx="5" fill="#142f42" stroke="none" stroke-width="1.6" />
+  <text x="272" y="140" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">97</text>
+  <rect x="319" y="25" width="62" height="44" rx="5" fill="#ffe3bf" stroke="none" stroke-width="1.6" />
+  <text x="350" y="55" fill="#a13e0b" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">c</text>
+  <line x1="350" y1="77" x2="350" y2="100" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="350" y1="100" x2="345.81850216855474" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="350" y1="100" x2="354.18149783144526" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <rect x="319" y="111.5" width="62" height="43" rx="5" fill="#ffe3bf" stroke="none" stroke-width="1.6" />
+  <text x="350" y="140" fill="#a13e0b" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">99</text>
+  <rect x="397" y="25" width="62" height="44" rx="5" fill="#142f42" stroke="none" stroke-width="1.6" />
+  <text x="428" y="55" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">a</text>
+  <line x1="428" y1="77" x2="428" y2="100" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="428" y1="100" x2="423.81850216855474" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="428" y1="100" x2="432.18149783144526" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <rect x="397" y="111.5" width="62" height="43" rx="5" fill="#142f42" stroke="none" stroke-width="1.6" />
+  <text x="428" y="140" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">97</text>
+  <rect x="475" y="25" width="62" height="44" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="506" y="55" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">b</text>
+  <line x1="506" y1="77" x2="506" y2="100" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="506" y1="100" x2="501.81850216855474" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="506" y1="100" x2="510.18149783144526" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <rect x="475" y="111.5" width="62" height="43" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="506" y="140" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">98</text>
+  <rect x="553" y="25" width="62" height="44" rx="5" fill="#142f42" stroke="none" stroke-width="1.6" />
+  <text x="584" y="55" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="middle">a</text>
+  <line x1="584" y1="77" x2="584" y2="100" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="584" y1="100" x2="579.8185021685547" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <line x1="584" y1="100" x2="588.1814978314453" y2="93.17980382352395" stroke="#465e6a" stroke-width="2" stroke-linecap="round" />
+  <rect x="553" y="111.5" width="62" height="43" rx="5" fill="#142f42" stroke="none" stroke-width="1.6" />
+  <text x="584" y="140" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="middle">97</text>
+</svg>

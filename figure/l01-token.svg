@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="408" viewBox="0 0 640 272" role="img" aria-labelledby="titre descr">
+  <title id="titre">La stessa frase in pezzi diversi</title>
+  <desc id="descr">Ogni casella rappresenta un token. Si può dividere biblioteca in bibli e oteca. Le altre parole restano uguali.</desc>
+  <rect x="0" y="0" width="640" height="272" rx="12" fill="#fcf9f1" stroke="none" stroke-width="1.6" />
+  <text x="40" y="42" fill="#142f42" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start">Una casella per ogni parola</text>
+  <rect x="40" y="59" width="65" height="48" rx="7" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="72.5" y="91" fill="#142f42" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="600" text-anchor="middle">La</text>
+  <rect x="374" y="59" width="115" height="48" rx="7" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="431.5" y="91" fill="#142f42" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="600" text-anchor="middle">apre</text>
+  <rect x="499" y="59" width="101" height="48" rx="7" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="549.5" y="91" fill="#142f42" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="600" text-anchor="middle">alle</text>
+  <rect x="115" y="59" width="249" height="48" rx="7" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="239.5" y="92" fill="#006962" font-family="DejaVu Sans,Arial,sans-serif" font-size="25" font-weight="600" text-anchor="middle">biblioteca</text>
+  <text x="40" y="165" fill="#142f42" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start">Una parola in due caselle</text>
+  <rect x="40" y="191" width="65" height="48" rx="7" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="72.5" y="223" fill="#142f42" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="600" text-anchor="middle">La</text>
+  <rect x="374" y="191" width="115" height="48" rx="7" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="431.5" y="223" fill="#142f42" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="600" text-anchor="middle">apre</text>
+  <rect x="499" y="191" width="101" height="48" rx="7" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="549.5" y="223" fill="#142f42" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="600" text-anchor="middle">alle</text>
+  <rect x="115" y="191" width="114" height="48" rx="7" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="172" y="224" fill="#006962" font-family="DejaVu Sans,Arial,sans-serif" font-size="25" font-weight="600" text-anchor="middle">bibli</text>
+  <rect x="239" y="191" width="125" height="48" rx="7" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="301.5" y="224" fill="#006962" font-family="DejaVu Sans,Arial,sans-serif" font-size="25" font-weight="600" text-anchor="middle">oteca</text>
+  <line x1="234" y1="177" x2="234" y2="254" stroke="#a13e0b" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <path d="M228 176 l6 8 6 -8 Z" stroke="#a13e0b" fill="#a13e0b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

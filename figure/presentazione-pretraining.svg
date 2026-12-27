@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="612"
+     viewBox="0 0 640 408" role="img" aria-labelledby="titolo descrizione">
+  <title id="titolo">Come una frase diventa un esempio di addestramento</title>
+  <desc id="descrizione">MiniLLM vede «I gatti di mia sorella» con l'ultima parola coperta.
+  In questo esempio propone «dorme». Scoprendo l'ultima parola nel testo
+  originale leggiamo «dormono».</desc>
+  <defs>
+    <pattern id="copertura" width="14" height="14" patternUnits="userSpaceOnUse"
+             patternTransform="rotate(27)">
+      <rect width="14" height="14" fill="#142f42"/>
+      <path d="M1 0V14" stroke="#345367" stroke-width="3"/>
+    </pattern>
+    <!-- I cinque token visibili restano nella stessa posizione in ogni riga. -->
+    <g id="inizio">
+      <g fill="#fff" stroke="#b7c8ca" stroke-width="1.6">
+        <rect x="24"  width="43"  height="52" rx="7"/>
+        <rect x="75"  width="94"  height="52" rx="7"/>
+        <rect x="177" width="53"  height="52" rx="7"/>
+        <rect x="238" width="80"  height="52" rx="7"/>
+        <rect x="326" width="119" height="52" rx="7"/>
+      </g>
+      <g fill="#142f42" font-size="26" text-anchor="middle" font-weight="600">
+        <text x="45.5"  y="35">I</text>
+        <text x="122"   y="35">gatti</text>
+        <text x="203.5" y="35">di</text>
+        <text x="278"   y="35">mia</text>
+        <text x="385.5" y="35">sorella</text>
+      </g>
+    </g>
+  </defs>
+  <rect width="640" height="408" rx="12" fill="#fcf9f1"/>
+  <path d="M24 136H616 M24 272H616" fill="none" stroke="#b7c8ca" stroke-width="1.5"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" fill="#142f42">
+    <g id="lettura">
+      <circle cx="42" cy="38" r="18" fill="#142f42"/>
+      <text x="42" y="46" font-size="22" text-anchor="middle" fill="#fff">1</text>
+      <text x="74" y="47" font-size="25">Nascondiamo l’ultima parola</text>
+      <use href="#inizio" y="65"/>
+      <rect x="453" y="65" width="163" height="52" rx="7" fill="url(#copertura)"/>
+      <text x="534.5" y="102" font-size="31" text-anchor="middle" fill="#fff">?</text>
+    </g>
+    <g id="previsione" transform="translate(0 136)">
+      <circle cx="42" cy="38" r="18" fill="#a13e0b"/>
+      <text x="42" y="46" font-size="22" text-anchor="middle" fill="#fff">2</text>
+      <text x="74" y="47" font-size="25">MiniLLM prova a completare la frase</text>
+      <use href="#inizio" y="65"/>
+      <rect x="453" y="65" width="163" height="52" rx="7"
+            fill="#ffe3bf" stroke="#a13e0b" stroke-width="1.8" stroke-dasharray="7 4"/>
+      <text x="534.5" y="100" font-size="26" text-anchor="middle" fill="#923808">dorme</text>
+    </g>
+    <g id="originale" transform="translate(0 272)">
+      <circle cx="42" cy="38" r="18" fill="#006962"/>
+      <text x="42" y="46" font-size="22" text-anchor="middle" fill="#fff">3</text>
+      <text x="74" y="47" font-size="25">Leggiamo la frase originale</text>
+      <use href="#inizio" y="65"/>
+      <rect x="453" y="65" width="163" height="52" rx="7"
+            fill="#d4eee5" stroke="#006962" stroke-width="1.8"/>
+      <text x="534.5" y="100" font-size="26" text-anchor="middle" fill="#005e56">dormono</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="384" viewBox="0 0 560 224"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42">
+  <title id="titolo">Dalla frase sullo schermo alla parola usata per la previsione</title>
+  <desc id="descrizione">La frase digitata è «La biblioteca apre alle». Una freccia collega soltanto la parola «alle» alla casella che indica ciò che il suggeritore riceve.</desc>
+  <rect width="560" height="224" rx="13" fill="#fcf9f1"/>
+  <g id="schermo">
+    <path d="M37 18 H58 Q64 18 64 24 V33 Q64 39 58 39 H48 L39 46 V39 H37 Q31 39 31 33 V24 Q31 18 37 18Z"
+          fill="none" stroke="#315361" stroke-width="2.6" stroke-linejoin="round"/>
+    <circle cx="40" cy="29" r="1.8"/><circle cx="47.5" cy="29" r="1.8"/><circle cx="55" cy="29" r="1.8"/>
+    <text x="81" y="39" font-size="24" font-weight="700">Il messaggio sullo schermo</text>
+    <rect x="23" y="57" width="514" height="69" rx="13" fill="#fff" stroke="#b7c8ca" stroke-width="1.7"/>
+    <text x="371" y="103" font-size="33" text-anchor="end">La biblioteca apre</text>
+    <rect x="385" y="67" width="103" height="49" rx="7" fill="#d4eee5"/>
+    <text x="436.5" y="103" font-size="33" text-anchor="middle" fill="#006962" font-weight="700">alle</text>
+    <path d="M491 70 V113" stroke="#142f42" stroke-width="2.5"/>
+  </g>
+  <g id="ultima-parola">
+    <path d="M436.5 121 V151 M428 143 L436.5 152 445 143" stroke="#006962"
+          fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="36" y="194" font-size="25" font-weight="700">Al suggeritore arriva</text>
+    <rect x="371" y="159" width="131" height="52" rx="10" fill="#006962"/>
+    <text x="436.5" y="195" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">alle</text>
+  </g>
+</svg>

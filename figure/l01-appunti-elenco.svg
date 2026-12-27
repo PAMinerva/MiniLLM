@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="840" viewBox="0 0 560 490"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42">
+  <title id="titolo">Il foglio dopo la lettura dei tre avvisi</title>
+  <desc id="descrizione">Il messaggio incompleto è «La biblioteca apre alle», con alle sottolineato. Il primo suggeritore propone sempre nove dopo alle. Il secondo sceglie la parola che segue più spesso alle negli avvisi. Le tre righe riportano scuola e otto, museo e nove, piscina e nove.</desc>
+  <g id="foglio" aria-hidden="true">
+    <rect width="560" height="490" rx="13" fill="#fcf9f1"/>
+    <rect x="17" y="14" width="532" height="468" rx="6" fill="#e1dccd"/>
+    <rect x="13" y="10" width="534" height="467" rx="6" fill="#fffefa" stroke="#cec9bd" stroke-width="1.5"/>
+    <path d="M14 64 H546 M14 108 H546 M14 152 H546 M14 196 H546 M14 240 H546 M14 284 H546 M14 328 H546 M14 372 H546 M14 416 H546 M14 460 H546" stroke="#c8dce2" stroke-width="1.4"/>
+    <path d="M49 11 V476" stroke="#e1a795" stroke-width="1.6"/>
+    <g fill="#f3efe3" stroke="#c1bdb3" stroke-width="1.5">
+      <circle cx="30" cy="51" r="7"/><circle cx="30" cy="227" r="7"/><circle cx="30" cy="403" r="7"/>
+    </g>
+  </g>
+  <g id="messaggio" font-size="29">
+    <text x="66" y="55">La biblioteca apre <tspan x="335" font-weight="700" fill="#006962">alle</tspan></text>
+    <path d="M334 60 Q361 62 397 59" stroke="#006962" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g>
+  <g id="istruzioni">
+    <g font-weight="700" font-size="25" fill="#006962">
+      <text x="66" y="99">Primo suggeritore</text>
+      <text x="66" y="187">Secondo suggeritore</text>
+    </g>
+    <g font-size="23">
+      <text x="66" y="143">Dopo «alle», suggerire sempre «nove».</text>
+      <text x="66" y="231">Suggerire la parola che negli avvisi</text>
+      <text x="66" y="275">segue più spesso «alle».</text>
+    </g>
+  </g>
+  <g id="elenco" transform="translate(0 319)">
+    <text x="66" y="0" font-weight="700" font-size="25" fill="#006962">Dagli avvisi</text>
+    <g font-size="26">
+      <text x="67" y="44">scuola</text>
+      <text x="67" y="88">museo</text>
+      <text x="67" y="132">piscina</text>
+    </g>
+    <g stroke="#64818b" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M197 35 H252 M244 28 L252 35 244 42"/>
+      <path d="M197 79 H252 M244 72 L252 79 244 86"/>
+      <path d="M197 123 H252 M244 116 L252 123 244 130"/>
+    </g>
+    <g font-weight="700" font-size="26">
+      <path d="M280 24 L369 21 371 47 279 49Z" fill="#ffe3bf"/>
+      <path d="M280 68 L374 65 375 91 279 93Z M280 111 L374 110 375 135 279 137Z" fill="#d6f2e0"/>
+      <text x="293" y="44" fill="#963908">otto</text>
+      <text x="293" y="88" fill="#09633b">nove</text>
+      <text x="293" y="132" fill="#09633b">nove</text>
+    </g>
+  </g>
+</svg>

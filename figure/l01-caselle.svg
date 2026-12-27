@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="896" viewBox="0 0 600 560"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42" text-anchor="middle">
+  <title id="titolo">L’ultima parola del messaggio in due momenti</title>
+  <desc id="descrizione">Le parole degli avvisi restano in ordine alfabetico. Quando il messaggio è «La biblioteca apre», la seconda casella, di «apre», contiene 1. Dopo aver scritto «alle», la prima casella, di «alle», contiene 1. Le altre otto contengono 0 in ciascun momento.</desc>
+  <rect width="600" height="560" rx="14" fill="#fcf9f1"/>
+  <rect x="18" y="18" width="564" height="524" rx="11" fill="#fff"/>
+  <path d="M18 146 V29 Q18 18 29 18 H571 Q582 18 582 29 V146Z" fill="#e9f1f2"/>
+  <g font-size="24" font-weight="700">
+    <text x="97" y="76" font-size="23">Parole dei</text>
+    <text x="97" y="107" font-size="23">tre avvisi</text>
+    <text x="278" y="52">Prima</text>
+    <text x="480" y="52">Poi</text>
+  </g>
+  <g font-size="25">
+    <text x="278" y="91">La biblioteca</text>
+    <text x="480" y="91">La biblioteca</text>
+    <rect x="239" y="99" width="78" height="39" rx="7" fill="#006962"/>
+    <text x="278" y="126" font-weight="700" fill="#fff">apre</text>
+    <text x="443" y="126">apre</text>
+    <rect x="481" y="99" width="70" height="39" rx="7" fill="#006962"/>
+    <text x="516" y="126" font-weight="700" fill="#fff">alle</text>
+  </g>
+  <g fill="#d4eee5">
+    <rect x="379" y="146" width="203" height="44"/>
+    <rect x="176" y="190" width="203" height="44"/>
+  </g>
+  <g stroke="#b7c8ca" fill="none" stroke-width="1.5">
+    <rect x="18" y="18" width="564" height="524" rx="11"/>
+    <path d="M176 18 V542 M379 18 V542 M18 146 H582 M18 190 H582 M18 234 H582 M18 278 H582
+             M18 322 H582 M18 366 H582 M18 410 H582 M18 454 H582 M18 498 H582"/>
+  </g>
+  <g id="caselle" font-size="26">
+    <g transform="translate(0 177)">
+      <text x="97">alle</text>
+      <text x="278">0</text><text x="480" fill="#00615a" font-weight="700">1</text>
+    </g>
+    <g transform="translate(0 221)">
+      <text x="97">apre</text>
+      <text x="278" fill="#00615a" font-weight="700">1</text><text x="480">0</text>
+    </g>
+    <g transform="translate(0 265)">
+      <text x="97">il</text>
+      <text x="278">0</text><text x="480">0</text>
+    </g>
+    <g transform="translate(0 309)">
+      <text x="97">la</text>
+      <text x="278">0</text><text x="480">0</text>
+    </g>
+    <g transform="translate(0 353)">
+      <text x="97">museo</text>
+      <text x="278">0</text><text x="480">0</text>
+    </g>
+    <g transform="translate(0 397)">
+      <text x="97">nove</text>
+      <text x="278">0</text><text x="480">0</text>
+    </g>
+    <g transform="translate(0 441)">
+      <text x="97">otto</text>
+      <text x="278">0</text><text x="480">0</text>
+    </g>
+    <g transform="translate(0 485)">
+      <text x="97">piscina</text>
+      <text x="278">0</text><text x="480">0</text>
+    </g>
+    <g transform="translate(0 529)">
+      <text x="97">scuola</text>
+      <text x="278">0</text><text x="480">0</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="660" viewBox="0 0 560 385"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42">
+  <title id="titolo">Due modi per arrivare allo stesso suggerimento</title>
+  <desc id="descrizione">Il primo suggeritore propone nove per istruzione. Il secondo sceglie la parola che segue più spesso alle nei tre avvisi. Otto compare una volta, nove due volte. Entrambi propongono nove.</desc>
+  <defs>
+    <g id="tasto">
+      <rect y="4" width="126" height="66" rx="12" fill="#abd4bc"/>
+      <rect width="126" height="65" rx="12" fill="#d6f2e0" stroke="#78b698" stroke-width="1.5"/>
+      <text x="63" y="43" text-anchor="middle" font-size="31" font-weight="700" fill="#09633b">nove</text>
+    </g>
+    <path id="freccia" d="M0 0 H54 M45 -9 L54 0 45 9"
+          fill="none" stroke="#425e69" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <rect width="560" height="385" rx="13" fill="#fcf9f1"/>
+  <g id="regola">
+    <circle cx="42" cy="34" r="19" fill="#142f42"/>
+    <text x="42" y="42" fill="#fff" font-weight="700" font-size="23" text-anchor="middle">1</text>
+    <text x="77" y="43" font-weight="700" font-size="25">La parola è già nell’istruzione</text>
+    <path d="M32 65 H301 L333 97 V149 H32 Z" fill="#fff" stroke="#b7c8ca" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="M301 65 V97 H333 Z" fill="#e1eaeb" stroke="#b7c8ca" stroke-width="1.7"/>
+    <g font-size="25" text-anchor="middle">
+      <text x="178" y="100">Dopo «alle»,</text>
+      <text x="178" y="132">sempre <tspan font-weight="700">«nove»</tspan>.</text>
+    </g>
+    <use href="#freccia" x="344" y="107"/>
+    <use href="#tasto" x="410" y="74"/>
+  </g>
+  <path d="M24 173 H536" stroke="#b7c8ca" stroke-width="1.7"/>
+  <g id="conteggi">
+    <circle cx="42" cy="206" r="19" fill="#006962"/>
+    <text x="42" y="214" fill="#fff" font-weight="700" font-size="23" text-anchor="middle">2</text>
+    <text x="77" y="215" font-weight="700" font-size="25">La scelta dipende dai conteggi</text>
+    <rect x="32" y="238" width="301" height="128" rx="10" fill="#fff" stroke="#b7c8ca" stroke-width="1.7"/>
+    <path d="M33 278 V248 Q33 239 42 239 H323 Q332 239 332 248 V278Z" fill="#eaf0f1"/>
+    <path d="M33 322 H332 M33 278 H332 M167 278 V365" fill="none" stroke="#b7c8ca" stroke-width="1.5"/>
+    <g text-anchor="middle">
+      <text x="182" y="266" font-size="23" font-weight="700">Dopo «alle»</text>
+      <g font-size="25" fill="#963908">
+        <text x="100" y="309">otto</text>
+        <text x="250" y="309">1 volta</text>
+      </g>
+      <g font-size="25" font-weight="700" fill="#09633b">
+        <text x="100" y="353">nove</text>
+        <text x="250" y="353">2 volte</text>
+      </g>
+    </g>
+    <use href="#freccia" x="344" y="301"/>
+    <use href="#tasto" x="410" y="268"/>
+  </g>
+</svg>

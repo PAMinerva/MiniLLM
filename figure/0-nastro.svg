@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="291" viewBox="0 0 640 194" role="img" aria-labelledby="titre descr">
+  <title id="titre">Due nastri di testo</title>
+  <desc id="descr">Il primo contiene abacaba. Sul secondo compaiono aba e una casella da completare.</desc>
+  <rect x="0" y="0" width="640" height="194" rx="12" fill="#fcf9f1" stroke="none" stroke-width="1.6" />
+  <text x="25" y="61" fill="#142f42" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="start">Esempio</text>
+  <rect x="142.185" y="32" width="59.63" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="172" y="63" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">a</text>
+  <rect x="209.185" y="32" width="59.63" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="239" y="63" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">b</text>
+  <rect x="276.185" y="32" width="59.63" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="306" y="63" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">a</text>
+  <rect x="343.185" y="32" width="59.63" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="373" y="63" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">c</text>
+  <rect x="410.185" y="32" width="59.63" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="440" y="63" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">a</text>
+  <rect x="477.185" y="32" width="59.63" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="507" y="63" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">b</text>
+  <rect x="544.185" y="32" width="59.63" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="574" y="63" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">a</text>
+  <line x1="25" y1="97" x2="615" y2="97" stroke="#b7c8ca" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 6"/>
+  <text x="25" y="146" fill="#142f42" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="start">Richiesta</text>
+  <rect x="142.185" y="117" width="59.63" height="46" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="172" y="148" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">a</text>
+  <rect x="209.185" y="117" width="59.63" height="46" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="239" y="148" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">b</text>
+  <rect x="276.185" y="117" width="59.63" height="46" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="306" y="148" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">a</text>
+  <rect x="343.185" y="117" width="59.63" height="46" rx="4" fill="#fcf9f1" stroke="#a13e0b" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="373" y="148" fill="#a13e0b" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">?</text>
+  <line x1="431" y1="140" x2="408" y2="140" stroke="#a13e0b" stroke-width="2" stroke-linecap="round" />
+  <line x1="408" y1="140" x2="414.82019617647603" y2="135.81850216855472" stroke="#a13e0b" stroke-width="2" stroke-linecap="round" />
+  <line x1="408" y1="140" x2="414.82019617647603" y2="144.18149783144528" stroke="#a13e0b" stroke-width="2" stroke-linecap="round" />
+  <text x="448" y="146" fill="#a13e0b" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="start">Quale lettera?</text>
+</svg>

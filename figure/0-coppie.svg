@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="339" viewBox="0 0 640 226" role="img" aria-labelledby="titre descr">
+  <title id="titre">Una finestra che scorre</title>
+  <desc id="descr">Le sei finestre in ordine. In evidenza le tre che iniziano per a.</desc>
+  <rect x="0" y="0" width="640" height="226" rx="12" fill="#fcf9f1" stroke="none" stroke-width="1.6" />
+  <rect x="35.51" y="24" width="72.98" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="72" y="55" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">a</text>
+  <rect x="117.50999999999999" y="24" width="72.98" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="154" y="55" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">b</text>
+  <rect x="199.51" y="24" width="72.98" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="236" y="55" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">a</text>
+  <rect x="281.51" y="24" width="72.98" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="318" y="55" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">c</text>
+  <rect x="363.51" y="24" width="72.98" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="400" y="55" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">a</text>
+  <rect x="445.51" y="24" width="72.98" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="482" y="55" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">b</text>
+  <rect x="527.51" y="24" width="72.98" height="46" rx="5" fill="#ffffff" stroke="#b7c8ca" stroke-width="1.6" />
+  <text x="564" y="55" fill="#142f42" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">a</text>
+  <line x1="78" y1="76" x2="113" y2="106" stroke="#006962" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="148" y1="76" x2="113" y2="106" stroke="#006962" stroke-width="1.8" stroke-linecap="round" />
+  <circle cx="113" cy="106" r="3" fill="#006962"/>
+  <rect x="79" y="119" width="68" height="42" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="113" y="147" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">ab</text>
+  <text x="113" y="195" fill="#006962" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">sì</text>
+  <line x1="160" y1="76" x2="195" y2="106" stroke="#465e6a" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="230" y1="76" x2="195" y2="106" stroke="#465e6a" stroke-width="1.8" stroke-linecap="round" />
+  <circle cx="195" cy="106" r="3" fill="#465e6a"/>
+  <rect x="161" y="119" width="68" height="42" rx="5" fill="#e6ecef" stroke="none" stroke-width="1.6" />
+  <text x="195" y="147" fill="#465e6a" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">ba</text>
+  <text x="195" y="195" fill="#465e6a" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">–</text>
+  <line x1="242" y1="76" x2="277" y2="106" stroke="#006962" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="312" y1="76" x2="277" y2="106" stroke="#006962" stroke-width="1.8" stroke-linecap="round" />
+  <circle cx="277" cy="106" r="3" fill="#006962"/>
+  <rect x="243" y="119" width="68" height="42" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="277" y="147" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">ac</text>
+  <text x="277" y="195" fill="#006962" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">sì</text>
+  <line x1="324" y1="76" x2="359" y2="106" stroke="#465e6a" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="394" y1="76" x2="359" y2="106" stroke="#465e6a" stroke-width="1.8" stroke-linecap="round" />
+  <circle cx="359" cy="106" r="3" fill="#465e6a"/>
+  <rect x="325" y="119" width="68" height="42" rx="5" fill="#e6ecef" stroke="none" stroke-width="1.6" />
+  <text x="359" y="147" fill="#465e6a" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">ca</text>
+  <text x="359" y="195" fill="#465e6a" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">–</text>
+  <line x1="406" y1="76" x2="441" y2="106" stroke="#006962" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="476" y1="76" x2="441" y2="106" stroke="#006962" stroke-width="1.8" stroke-linecap="round" />
+  <circle cx="441" cy="106" r="3" fill="#006962"/>
+  <rect x="407" y="119" width="68" height="42" rx="5" fill="#d4eee5" stroke="none" stroke-width="1.6" />
+  <text x="441" y="147" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">ab</text>
+  <text x="441" y="195" fill="#006962" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">sì</text>
+  <line x1="488" y1="76" x2="523" y2="106" stroke="#465e6a" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="558" y1="76" x2="523" y2="106" stroke="#465e6a" stroke-width="1.8" stroke-linecap="round" />
+  <circle cx="523" cy="106" r="3" fill="#465e6a"/>
+  <rect x="489" y="119" width="68" height="42" rx="5" fill="#e6ecef" stroke="none" stroke-width="1.6" />
+  <text x="523" y="147" fill="#465e6a" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="middle">ba</text>
+  <text x="523" y="195" fill="#465e6a" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">–</text>
+</svg>

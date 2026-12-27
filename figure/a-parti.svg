@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="288" viewBox="0 0 640 192" role="img" aria-labelledby="titre descr">
+  <title id="titre">Tre parti uguali</title>
+  <desc id="descr">La previsione assegna due terzi a b e un terzo a c.</desc>
+  <rect x="0" y="0" width="640" height="192" rx="12" fill="#fcf9f1" stroke="none" stroke-width="1.6" />
+  <rect x="32" y="26" width="192" height="62" rx="0" fill="#006962" stroke="none" stroke-width="1.6" />
+  <text x="128" y="67" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="28" font-weight="700" text-anchor="middle">b</text>
+  <rect x="224" y="26" width="192" height="62" rx="0" fill="#006962" stroke="none" stroke-width="1.6" />
+  <text x="320" y="67" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="28" font-weight="700" text-anchor="middle">b</text>
+  <rect x="416" y="26" width="192" height="62" rx="0" fill="#a13e0b" stroke="none" stroke-width="1.6" />
+  <text x="512" y="67" fill="#ffffff" font-family="DejaVu Sans Mono,monospace" font-size="28" font-weight="700" text-anchor="middle">c</text>
+  <line x1="224" y1="26" x2="224" y2="88" stroke="#fcf9f1" stroke-width="3" stroke-linecap="round" />
+  <line x1="416" y1="26" x2="416" y2="88" stroke="#fcf9f1" stroke-width="3" stroke-linecap="round" />
+  <path d="M33 97 v10 h377 v-10" stroke="#006962" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M422 97 v10 h185 v-10" stroke="#a13e0b" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="222" y="151" fill="#006962" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">2/3</text>
+  <text x="222" y="176" fill="#006962" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" text-anchor="middle">circa 66,67%</text>
+  <text x="515" y="151" fill="#a13e0b" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">1/3</text>
+  <text x="515" y="176" fill="#a13e0b" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" text-anchor="middle">circa 33,33%</text>
+</svg>
