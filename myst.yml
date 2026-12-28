@@ -21,9 +21,9 @@ project:
           children:
             - title: Modulo 1 · Introduzione e terminologia
               children:
-                - file: lezione-01.md
+                - file: lezioni/modulo-01/lezione-01.md
                   title: Lezione 1 · Intelligenza artificiale, machine learning e deep learning
-                - file: lezione-02.md
+                - file: lezioni/modulo-01/lezione-02.md
                   title: Lezione 2 · Che cos'è un modello e cosa significa apprendere
                 - title: Lezione 3 · Dati, esempi e obiettivi
                   children: []
@@ -57,7 +57,7 @@ project:
                   children: []
                 - title: Lezione 17 · Addestramento completo in Python
                   children: []
-                - file: milestone-0.md
+                - file: laboratori/milestone-0.md
                   title: La lettera successiva (C++ facoltativo)
         - title: II · Reti neurali e deep learning
           children:
@@ -121,7 +121,7 @@ project:
                   children: []
                 - title: Confronto fra vocabolari
                   children: []
-                - file: milestone-1.md
+                - file: laboratori/milestone-1.md
                   title: Dal testo ai token (C++ facoltativo)
             - title: Modulo 6 · Modelli linguistici statistici
               children:
@@ -513,7 +513,7 @@ project:
       children:
         - title: Matematica
           children:
-            - file: appendice-a.md
-            - file: appendice-b.md
+            - file: appendici/matematica/appendice-a.md
+            - file: appendici/matematica/appendice-b.md
         - title: Python
           children: []

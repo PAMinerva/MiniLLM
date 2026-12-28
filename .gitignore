@@ -2,5 +2,5 @@ _build/
 
 # Vecchio indice, copertina e note locali sulle illustrazioni
 /index.md
-/figure/miniLLM-stampa.png
+/figure/comuni/miniLLM-stampa.png
 /figure/README.md

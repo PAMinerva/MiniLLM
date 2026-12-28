@@ -117,7 +117,7 @@ scegliere la parola successiva?
 Lo costruiremo in Python e gli daremo tre brevi avvisi sugli orari
 di apertura.
 
-:::{figure} figure/presentazione-avvisi.svg
+:::{figure} figure/comuni/avvisi.svg
 :alt: La scuola apre alle otto. Il museo apre alle nove. La piscina apre alle nove.
 
 Questi avvisi saranno i nostri **dati di addestramento**, cioè
@@ -129,7 +129,7 @@ scrivere *otto*. Che cosa proporrà il suggeritore? Per ora terrà
 conto solo dell'ultima parola digitata, *alle*, e cercherà quella
 che la segue più spesso nei tre avvisi.
 
-:::{figure} figure/presentazione-suggerimento.svg
+:::{figure} figure/presentazione/suggerimento.svg
 :alt: Dopo «alle» compare «otto» una volta, nell'avviso della scuola, e «nove» due volte, negli avvisi del museo e della piscina. Il suggerimento è «La biblioteca apre alle nove», con «nove» in verde.
 
 Nessuno dei tre avvisi dice a che ora apre la biblioteca.
@@ -187,7 +187,7 @@ come dividerli in token. Potremo unire token brevi per formarne
 di più lunghi. I token di partenza e quelli nuovi formeranno
 insieme il vocabolario del modello.
 
-:::{figure} figure/l01-token.svg
+:::{figure} figure/comuni/token.svg
 :alt: La frase «La biblioteca apre alle» è divisa in quattro token nella prima riga e in cinque nella seconda, dove «biblioteca» è divisa in «bibli» e «oteca».
 
 Ogni casella rappresenta un token. Poiché MiniLLM ne genera uno
@@ -247,7 +247,7 @@ Per semplicità, qui ogni parola è un token. Copriamo l'ultima parola
 con un dito. MiniLLM vede solo «I gatti di mia sorella…» e prova
 a completare la frase.
 
-:::{figure} figure/presentazione-pretraining.svg
+:::{figure} figure/presentazione/pretraining.svg
 :alt: MiniLLM legge «I gatti di mia sorella» con l'ultima parola coperta. Propone «dorme». La frase nel racconto è «I gatti di mia sorella dormono».
 
 MiniLLM propone *dorme*. Sollevando il dito scopriamo che l'autore
@@ -441,7 +441,7 @@ di file Excel e passa i dati a MiniLLM. Se manca la riga di mercoledì,
 il modello può chiedere quante ore abbiamo studiato quel giorno.
 Con i dati completi, può indicare quali somme affidare alla calcolatrice.
 
-:::{figure} figure/l01-agente.svg
+:::{figure} figure/comuni/agente.svg
 :alt: L'utente chiede in chat «A che ora apre la biblioteca sabato?». L'assistente AI inserisce la domanda nel contesto e lo invia a MiniLLM. Il modello propone una ricerca online. L'assistente verifica che la ricerca sia autorizzata e consulta il sito della biblioteca. Il sito indica «Sabato, apertura alle dieci». L'assistente aggiunge l'orario e la fonte al contesto e lo invia di nuovo a MiniLLM. Il modello genera la risposta «Secondo il sito, apre alle dieci» e la restituisce all'assistente, che la mostra in chat.
 
 Nei tre avvisi della parte I mancava l'orario della biblioteca.

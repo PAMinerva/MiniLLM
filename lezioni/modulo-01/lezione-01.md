@@ -39,7 +39,7 @@ Noi abbiamo già in mente la frase intera. Il suggeritore, invece, deve
 provare a indovinare quale parola stiamo per scrivere. Per cominciare
 gli daremo un solo indizio, l'ultima parola che abbiamo digitato.
 
-:::{figure} figure/l01-messaggio.svg
+:::{figure} figure/lezione-01/messaggio.svg
 :alt: Nel messaggio si legge «La biblioteca apre alle». Delle quattro parole, soltanto «alle» viene passata al suggeritore.
 
 Sul telefono rimane visibile tutto il messaggio. Per scegliere la parola
@@ -82,7 +82,7 @@ e annotiamo la sua istruzione.
 Come facciamo a scoprire qual è questa parola? Proviamo a svolgere
 su carta il lavoro che più avanti affideremo al computer.
 
-:::{figure} figure/presentazione-avvisi.svg
+:::{figure} ../../figure/comuni/avvisi.svg
 :alt: La scuola apre alle otto. Il museo apre alle nove. La piscina apre alle nove.
 
 Gli avvisi sono le tre frasi complete da cui imparare. Il messaggio
@@ -97,7 +97,7 @@ Facciamo lo stesso per il museo e per la piscina, dedicando una riga
 a ciascun avviso. Se ritroviamo una parola che abbiamo già annotato,
 scriviamola di nuovo. Fra poco ci servirà sapere quante volte compare.
 
-:::{figure} figure/l01-appunti-elenco.svg
+:::{figure} figure/lezione-01/appunti-elenco.svg
 :alt: In cima al foglio c'è «La biblioteca apre alle», con «alle» sottolineato. Seguono le istruzioni dei due suggeritori. Sotto «Dagli avvisi» si leggono le tre coppie scuola e otto, museo e nove, piscina e nove.
 
 Per ogni avviso, a sinistra della freccia abbiamo scritto il nome
@@ -120,7 +120,7 @@ e due colonne.
 Una volta compilata la tabella, i nostri appunti dovrebbero assomigliare
 a quelli mostrati qui sotto.
 
-:::{figure} figure/l01-appunti-tabella.svg
+:::{figure} figure/lezione-01/appunti-tabella.svg
 :alt: Sotto l'elenco dei tre avvisi è stata aggiunta la tabella «Dopo alle». Nella colonna «Occorrenze» si legge 1 accanto a «otto» e 2 accanto a «nove».
 
 Nell'elenco ci sono tre righe, una per avviso. Nella tabella ne
@@ -142,7 +142,7 @@ gli basta confrontare i due conteggi della tabella. Dopo *alle* ha
 trovato *nove* due volte e *otto* una volta sola. Scriviamo quindi
 *nove* nello spazio che avevamo lasciato libero.
 
-:::{figure} figure/l01-appunti-completamento.svg
+:::{figure} figure/lezione-01/appunti-completamento.svg
 :alt: Prima, sul foglio si legge «La biblioteca apre alle», con «alle» sottolineato. Dopo, nello spazio lasciato libero, compare «nove» evidenziato in verde.
 
 Abbiamo lasciato sottolineata la parola *alle* per ricordare quale
@@ -157,7 +157,7 @@ Entrambi i suggeritori hanno proposto *nove*. Se guardassimo soltanto
 la tastiera, i due ci sembrerebbero identici. Rileggiamo le istruzioni
 sul foglio per capire che cosa li distingue.
 
-:::{figure} figure/l01-due-suggeritori.svg
+:::{figure} figure/lezione-01/due-suggeritori.svg
 :alt: Nel primo suggeritore «nove» è già nell'istruzione. Il secondo trova «otto» una volta e «nove» due volte dopo «alle». Anche il secondo propone «nove».
 
 Nel primo caso si può sapere quale parola uscirà leggendo la sola
@@ -178,7 +178,7 @@ più spesso *nove* che *otto*.
 Mettiamo per un attimo da parte i tre avvisi e pieghiamo il foglio
 in modo da vedere soltanto la tabella **Dopo «alle»**.
 
-:::{figure} figure/l01-appunti-piegati.svg
+:::{figure} figure/lezione-01/appunti-piegati.svg
 :alt: La parte superiore del foglio è ripiegata all'indietro. Resta visibile la tabella «Dopo alle», con 1 accanto a «otto» e 2 accanto a «nove».
 
 La piega nasconde l'elenco dei luoghi. Restano visibili le due parole
@@ -264,7 +264,7 @@ Il programma conta due arrivi alle 8:00 e tre alle 8:10. Anche questa
 volta risponde *8:10*. Per mercoledì ha letto un orario già registrato.
 Per sabato ha previsto dieci minuti di ritardo e potrebbe sbagliarsi.
 
-:::{figure} figure/l01-orari-treno.svg
+:::{figure} figure/lezione-01/orari-treno.svg
 :alt: Dal registro degli arrivi partono due percorsi. A sinistra si legge la riga di mercoledì, con arrivo alle 8:10. A destra si contano tutti gli arrivi, due alle 8:00 e tre alle 8:10. Per sabato si prevede l'orario più frequente, le 8:10.
 
 La risposta è la stessa. Per mercoledì abbiamo un dato osservato,
@@ -310,7 +310,7 @@ digitiamo *alle*, l'1 si sposta accanto ad *alle*. La parola *apre*
 è ancora nel messaggio, ma la sua casella torna a 0 perché *apre*
 non è più l'ultima parola.
 
-:::{figure} figure/l01-caselle.svg
+:::{figure} figure/lezione-01/caselle.svg
 :alt: Due colonne mostrano lo stesso messaggio in due momenti. Per «La biblioteca apre» l'1 è nella seconda casella, accanto ad «apre». Per «La biblioteca apre alle» è nella prima, accanto ad «alle». In ciascuna colonna le altre otto caselle contengono 0.
 
 L'elenco delle parole viene dai tre avvisi. Le due colonne mostrano
@@ -346,7 +346,7 @@ compongono. La larghezza può variare da uno strato all'altro. Nelle
 due reti qui sotto abbiamo scelto tre neuroni per ciascuno degli
 *strati intermedi*, quelli che precedono lo strato di uscita.
 
-:::{figure} figure/l01-strati.svg
+:::{figure} figure/lezione-01/strati.svg
 :alt: Entrambe le reti ricevono la sequenza 100000000 per «alle». La prima ha uno strato intermedio di tre neuroni, la seconda ne ha tre con tre neuroni ciascuno. In entrambe, i nove neuroni di uscita assegnano un punteggio a ciascuna delle nove parole. Il punteggio più alto va a «nove», 7 nella prima rete e 6 nella seconda.
 
 Ogni cerchio rappresenta un neurone. Le frecce indicano il passaggio
@@ -401,7 +401,7 @@ Terminato l'addestramento, la rete produrrà gli stessi punteggi per
 entrambe le frasi. Anche aggiungendo altri strati, continuerà a
 mancarle un'informazione essenziale, il luogo di cui stiamo parlando.
 
-:::{figure} figure/l01-scuola-museo.svg
+:::{figure} figure/lezione-01/scuola-museo.svg
 :alt: Per completare «La scuola apre alle…» e «Il museo apre alle…» la rete riceve ogni volta la sequenza 100000000, che indica «alle». Il suggeritore propone «nove» per entrambe le frasi. Nell'avviso della scuola la parola nascosta è «otto», in quello del museo è «nove».
 
 In questo esempio il suggeritore indovina solo l'orario del museo.

@@ -12,7 +12,7 @@ Un'**osservazione** è un singolo caso che abbiamo registrato. Questa volta
 il caso è una coppia di lettere vicine. Contiamo anche le coppie che si
 sovrappongono. La `b` in seconda posizione chiude `ab` e apre `ba`.
 
-:::{figure} figure/a-tacche.svg
+:::{figure} figure/appendice-a/tacche.svg
 :alt: Le sei coppie ab, ba, ac, ca, ab e ba sono raggruppate per tipo. Due ab, due ba, una ac e una ca.
 
 Ogni tacca corrisponde a una finestra del testo. Sommando le tacche ritroviamo tutte e sei le finestre.
@@ -35,7 +35,7 @@ Il numero sopra la linea, il *numeratore*, conta i casi di interesse.
 Quello sotto, il *denominatore*, conta tutti i casi ammessi dalla domanda.
 Dividendo il primo per il secondo otteniamo la **frequenza relativa**.
 
-:::{figure} figure/a-filtro.svg
+:::{figure} figure/appendice-a/filtro.svg
 :alt: Fra tutte le sei finestre ci sono due ab. Se guardiamo solo le tre finestre che iniziano per a, due finiscono per b.
 
 Le due finestre `ab` restano le stesse. Cambia l'insieme in cui le cerchiamo.
@@ -56,7 +56,7 @@ $$
   = \frac{N(ab)}{N(ab)+N(ac)}
   = \frac{2}{2+1}
   = \frac{2}{3}.
-$$
+$$ (eq-a-probabilita-condizionata)
 
 L'ultima `a` del testo non ha una lettera successiva osservata, quindi
 non entra nel denominatore. Se nei dati comparisse anche `aa`, occorrerebbe
@@ -78,7 +78,7 @@ Dividere due per tre dà $0{,}666\ldots$ e dividere uno per tre dà
 $0{,}333\ldots$. Per ottenere la **percentuale** moltiplichiamo per cento.
 Il simbolo $\approx$ indica un valore arrotondato.
 
-:::{figure} figure/a-parti.svg
+:::{figure} figure/appendice-a/parti.svg
 :alt: Un nastro diviso in tre parti uguali assegna due terzi a b e un terzo a c, circa 66,67 per cento e 33,33 per cento.
 
 La lunghezza di ogni tratto rappresenta la parte della probabilità assegnata alla lettera.
@@ -87,14 +87,14 @@ La lunghezza di ogni tratto rappresenta la parte della probabilità assegnata al
 $$
 \widehat P(b\mid a)\approx 66{,}67\%,\qquad
 \widehat P(c\mid a)\approx 33{,}33\%.
-$$
+$$ (eq-a-percentuali)
 
 L'elenco delle probabilità dei possibili esiti si chiama **distribuzione**.
 Prima di arrotondare, controlliamo che la somma valga uno.
 
 $$
 \frac{2}{3}+\frac{1}{3}=\frac{3}{3}=1.
-$$
+$$ (eq-a-somma-probabilita)
 
 Se scegliamo sempre la lettera più probabile, a parità di contesto otterremo
 sempre `b`. Se invece immaginiamo di pescare un biglietto da un sacchetto
@@ -109,7 +109,7 @@ prima di ogni estrazione mantiene le stesse probabilità.
 Confrontiamo le righe apprese da `abaca` e da `a`. Il programma risponde `?`
 in entrambi i casi. La tabella permette di distinguerli.
 
-:::{figure} figure/a-parita.svg
+:::{figure} figure/appendice-a/parita.svg
 :alt: Con abaca ciascuna risposta ha un caso su due. Con a non ci sono coppie osservate e il totale è zero.
 
 A sinistra abbiamo osservazioni in equilibrio. A destra la riga è vuota.

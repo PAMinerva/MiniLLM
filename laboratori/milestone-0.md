@@ -14,7 +14,7 @@ partire da [A.1 · Dalle osservazioni ai conteggi](#a-conteggi).
 La parte C++ usa un ciclo, due contatori e una funzione.
 :::
 
-:::{figure} figure/0-nastro.svg
+:::{figure} figure/milestone-0/nastro.svg
 :alt: Sopra, il testo completo abacaba. Sotto, un nuovo inizio aba con la quarta casella vuota.
 
 Il testo sopra è l'esempio da studiare. Sul secondo nastro dobbiamo decidere che cosa scrivere.
@@ -47,7 +47,7 @@ Facciamo scorrere una finestra di due lettere, una posizione per volta.
 La prima lettera è ciò che conosciamo, la seconda è la risposta che abbiamo
 osservato. Segniamo tutte le finestre che cominciano con `a`.
 
-:::{figure} figure/0-coppie.svg
+:::{figure} figure/milestone-0/coppie.svg
 :alt: Le sei coppie sono ab, ba, ac, ca, ab e ba. La prima, la terza e la quinta cominciano per a.
 
 L'ultima `a` non apre alcuna coppia. Dopo di lei non c'è una lettera da osservare.
@@ -57,7 +57,7 @@ Per ogni `ab` aggiungiamo una tacca nella colonna di `b` e per ogni
 `ac` una nella colonna di `c`. Una volta letto tutto il testo, possiamo
 mettere da parte il foglio originale. Per decidere basta la riga della tabella.
 
-:::{figure} figure/0-addestramento.svg
+:::{figure} figure/milestone-0/addestramento.svg
 :alt: I contatori di b e c partono da zero, poi diventano 1 e 0, 1 e 1, infine 2 e 1.
 
 Ogni colonna mostra i valori dopo aver letto la coppia indicata. Le altre coppie lasciano invariata questa riga.
@@ -80,7 +80,7 @@ L'**inferenza** consiste nell'usare ciò che MiniLLM ha imparato per
 rispondere a una richiesta. Riceviamo `aba`. La lettera finale è `a`,
 quindi leggiamo la riga che abbiamo appena costruito, lasciandola intatta.
 
-:::{figure} figure/0-inferenza.svg
+:::{figure} figure/milestone-0/inferenza.svg
 :alt: Sia aba sia aca terminano in a. MiniLLM consulta la stessa riga e trova due casi per b e uno per c.
 
 MiniLLM dà la stessa previsione a due inizi diversi. Nella sua finestra entra una sola lettera.
@@ -171,7 +171,7 @@ Sostituiamo `abacaba` con `acabaca`, lasciando identiche le due richieste.
 Quali saranno le tre righe di output? Prima annotiamo la previsione,
 poi ricompiliamo ed eseguiamo il programma.
 
-:::{figure} figure/0-confronto.svg
+:::{figure} figure/milestone-0/confronto.svg
 :alt: Con abacaba vince b con due osservazioni. Con acabaca vince c con due osservazioni. La richiesta è sempre aba.
 
 Il programma esegue le stesse istruzioni. Il testo su cui si addestra determina la risposta.

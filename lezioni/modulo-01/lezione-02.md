@@ -34,7 +34,7 @@ Anche questa volta bastano carta e penna. Prepariamo due foglietti
 e riprendiamo il foglio degli appunti della lezione 1. Se non lo
 abbiamo più, possiamo ricostruire in poche righe la parte che ci serve.
 
-:::{figure} figure/l02-preparazione.svg
+:::{figure} figure/lezione-02/preparazione.svg
 :alt: A sinistra, il foglio piegato della lezione 1 mostra la tabella Dopo «alle», con 1 accanto a «otto» e 2 accanto a «nove». A destra ci sono due foglietti vuoti e una penna.
 
 Per ora lasciamo i due foglietti in bianco. Uno servirà per i conteggi
@@ -53,7 +53,7 @@ Se invece partiamo da un foglio nuovo, scriviamo in cima «La biblioteca
 apre alle» e sottolineiamo *alle*. Sotto il messaggio ricopiamo le due
 istruzioni mostrate nell'illustrazione seguente.
 
-:::{figure} figure/l02-messaggio-coperto.svg
+:::{figure} figure/lezione-02/messaggio-coperto.svg
 :alt: In alto si legge «La biblioteca apre alle nove». In basso una striscia gialla copre «nove» e lascia visibile «alle» sottolineato. Primo suggeritore. Dopo «alle», suggerire sempre «nove». Secondo suggeritore. Suggerire la parola che negli avvisi segue più spesso «alle».
 
 La striscia gialla copre solo la parola *nove* alla fine del messaggio.
@@ -66,7 +66,7 @@ il museo anticipi l'apertura dalle nove alle otto. Sostituiamo soltanto
 il suo avviso. La scuola continua ad aprire alle otto e la piscina
 alle nove.
 
-:::{figure} figure/l02-museo.svg
+:::{figure} figure/lezione-02/museo.svg
 :alt: Due versioni dello stesso avviso. Prima si leggeva «Il museo apre alle nove». Ora si legge «Il museo apre alle otto». Gli orologi segnano rispettivamente le nove e le otto.
 
 Il nuovo avviso prende il posto del precedente. Abbiamo ancora tre
@@ -99,7 +99,7 @@ Sull'altro foglietto scriviamo **Avvisi aggiornati** e disegniamo la stessa
 tabella. Nella colonna **Parola** riportiamo *otto* e *nove*.
 Lasciamo per ora vuota la colonna **Occorrenze**.
 
-:::{figure} figure/l02-foglietti.svg
+:::{figure} figure/lezione-02/foglietti.svg
 :alt: Sul foglietto «Avvisi originali» la tabella Dopo «alle» riporta 1 accanto a «otto» e 2 accanto a «nove». Sul foglietto «Avvisi aggiornati» la colonna Occorrenze è ancora vuota.
 
 I titoli in cima ai foglietti ci serviranno per ricordare da quali
@@ -127,7 +127,7 @@ Nell'avviso della scuola troviamo *otto*. Questa volta ritroviamo
 scriviamo quindi 2 accanto a *otto*. Rimane solo l'avviso della
 piscina, perciò scriviamo 1 accanto a *nove*.
 
-:::{figure} figure/l02-conteggi.svg
+:::{figure} figure/lezione-02/conteggi.svg
 :alt: Negli avvisi della scuola e del museo dopo «alle» compare «otto», per un totale di due volte. Solo nell'avviso della piscina compare «nove» dopo «alle».
 
 Con una sola sostituzione sono cambiati entrambi i conteggi. L'avviso
@@ -155,7 +155,7 @@ Negli avvisi originali, dopo *alle* troviamo *nove* due volte e
 Negli avvisi aggiornati i conteggi si invertono. Ora è *otto* a
 comparire due volte dopo *alle* e il suggeritore propone *otto*.
 
-:::{figure} figure/l02-scambio.svg
+:::{figure} figure/lezione-02/scambio.svg
 :alt: Il secondo suggeritore riceve sempre «alle». Con la tabella originale, otto 1 e nove 2, propone «nove». Con la tabella aggiornata, otto 2 e nove 1, propone «otto».
 
 Entrambe le tabelle riguardano il secondo suggeritore. In ciascuna
@@ -180,7 +180,7 @@ secondo suggeritore è proprio la tabella che abbiamo compilato.**
 Ci basta leggerla per sapere quali parole abbiamo trovato subito
 dopo *alle* e quante volte è comparsa ciascuna.
 
-:::{figure} figure/l02-tabella-compilata.svg
+:::{figure} figure/lezione-02/tabella-compilata.svg
 :alt: Sul foglietto degli avvisi aggiornati, la tabella Dopo «alle» ha due colonne, Parola e Occorrenze. La prima riga riporta «otto» con 2 occorrenze, la seconda «nove» con 1.
 
 Il 2 accanto a *otto* indica che in due dei tre avvisi aggiornati
@@ -191,7 +191,7 @@ Un **modello** (*model*) descrive il legame fra ciò che sappiamo
 e ciò che vogliamo prevedere. Qui conosciamo l'ultima parola del
 messaggio, *alle*, e vogliamo prevedere la successiva.
 
-:::{figure} figure/l02-continuazioni.svg
+:::{figure} figure/lezione-02/continuazioni.svg
 :alt: Da «alle» partono due frecce. Una porta a «otto», che segue «alle» due volte negli avvisi aggiornati. L'altra porta a «nove», che la segue una volta.
 
 Ogni freccia corrisponde a una riga della tabella e collega *alle*
@@ -210,7 +210,7 @@ contare quante volte compare ciascuna parola che la segue negli
 avvisi. Possiamo quindi rappresentare la struttura con una tabella
 vuota intitolata **Dopo [ultima parola]**.
 
-:::{figure} figure/l02-tabella-vuota.svg
+:::{figure} figure/lezione-02/tabella-vuota.svg
 :alt: In alto, la tabella vuota Dopo [ultima parola] con le colonne Parola e Occorrenze. Sotto, due tabelle con la stessa struttura. Dopo «alle» troviamo «otto» due volte e «nove» una volta. Dopo «apre» troviamo «alle» tre volte.
 
 Al posto delle parole tra parentesi quadre inseriamo l'ultima
@@ -231,7 +231,7 @@ Il conteggio sale a 2 e la riga resta una sola. Nell'avviso della
 piscina troviamo una parola diversa, *nove*. Compare così la seconda
 riga, con un conteggio di 1.
 
-:::{figure} figure/l02-struttura-modello.svg
+:::{figure} figure/lezione-02/struttura-modello.svg
 :alt: Dopo l'avviso della scuola la tabella contiene una sola riga, «otto» con 1 occorrenza. Con l'avviso del museo il conteggio di «otto» sale a 2. Con l'avviso della piscina si aggiunge la riga «nove» con 1 occorrenza.
 
 A destra vediamo la stessa tabella in tre momenti. A ogni passaggio
@@ -247,7 +247,7 @@ Entrambi contengono la tabella **Dopo «alle»**. La struttura è
 identica, ma con il nuovo orario del museo sono cambiati i conteggi.
 I due foglietti mostrano due versioni dello stesso modello.
 
-:::{figure} figure/l02-versioni-modello.svg
+:::{figure} figure/lezione-02/versioni-modello.svg
 :alt: A sinistra, con il museo che apre alle nove, la tabella Dopo «alle» del foglietto «Avvisi originali» riporta «otto» una volta e «nove» due volte. A destra, con il museo che apre alle otto, la tabella del foglietto «Avvisi aggiornati» riporta «otto» due volte e «nove» una volta.
 
 L'avviso del museo è l'unico a cambiare. Il conteggio di *otto*
@@ -275,7 +275,7 @@ conteggi. Per completare «La biblioteca apre alle…», la **funzione
 di previsione** consulterà la tabella già pronta e proporrà la
 parola con il conteggio più alto.
 
-:::{figure} figure/l02-programma-modello.svg
+:::{figure} figure/lezione-02/programma-modello.svg
 :alt: Il secondo suggeritore è un unico programma Python. La funzione di addestramento ricava dai tre avvisi aggiornati la tabella Dopo «alle», con 2 occorrenze di «otto» e 1 di «nove». Per completare «La biblioteca apre alle…», la funzione di previsione consulta la tabella e propone «otto».
 
 In questo esercizio le due funzioni in blu fanno parte dello stesso
@@ -292,7 +292,7 @@ una accanto all'altra, con la più frequente a sinistra. La tabella
 contiene già tutto ciò che serve. **Possiamo cambiare il programma
 senza addestrare di nuovo il modello.**
 
-:::{figure} figure/l02-tastiera.svg
+:::{figure} figure/lezione-02/tastiera.svg
 :alt: Due tastiere mostrano lo stesso messaggio e usano la stessa tabella. La prima propone soltanto «otto». Sulla seconda compaiono insieme «otto» a sinistra e «nove» a destra.
 
 La stessa tabella permette di proporre solo *otto* oppure di

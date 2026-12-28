@@ -25,7 +25,7 @@ Costruiremo la versione più semplice, `ByteTokenizer`.
 `encode` trasforma il testo in una sequenza di ID. `decode` usa questi ID
 per ricostruire il testo. Fare andata e ritorno si chiama **round trip**.
 
-:::{figure} figure/1-ciclo.svg
+:::{figure} figure/milestone-1/ciclo.svg
 :alt: La lettera é diventa gli ID 195 e 169 con encode. Con decode si ritrova la stessa lettera.
 
 Il test confronta ciò che è entrato con ciò che è uscito, byte per byte.
@@ -65,7 +65,7 @@ Il **vocabolario** è l'insieme dei token che il tokenizer conosce.
 Riserviamo un posto a ognuno dei 256 valori possibili. Tra questi ci
 sono anche i tre che ci servono per rappresentare `abacaba`.
 
-:::{figure} figure/1-riga.svg
+:::{figure} figure/milestone-1/riga.svg
 :alt: Il testo abacaba viene codificato negli identificatori 97, 98, 97, 99, 97, 98 e 97.
 
 Nel primo esperimento le coppie `ab` e `ac` diventano rispettivamente `97, 98` e `97, 99`. Le posizioni delle coppie sono rimaste le stesse.
@@ -107,7 +107,7 @@ accenti, le cifre da 0 a 9 e lo spazio, occupano un byte ciascuno.
 | `你` | `[228, 189, 160]` | 3 |
 | `🙂` | `[240, 159, 153, 130]` | 4 |
 
-:::{figure} figure/1-lunghezze.svg
+:::{figure} figure/milestone-1/lunghezze.svg
 :alt: A occupa il byte 65, é i byte 195 e 169, la faccina i byte 240, 159, 153 e 130. In tutto sono sette.
 
 Tre simboli, sette posizioni nella stringa. Leggendo la figura dall'alto verso il basso si vedono i confini di ogni gruppo.
@@ -155,7 +155,7 @@ La lettera `é` può arrivare come un unico punto di codice oppure come
 una `e` seguita da un accento combinante, cioè un segno che si sovrappone
 alla lettera precedente.
 
-:::{figure} figure/1-normalizzazione.svg
+:::{figure} figure/milestone-1/normalizzazione.svg
 :alt: La é composta, U+00E9, richiede i byte 195 e 169. La e e l'accento U+0301 separati richiedono 101, 204 e 129.
 
 Le due scritture possono apparire identiche. Il confronto dei byte rivela quale abbiamo ricevuto.
@@ -263,7 +263,7 @@ La conversione a `unsigned char` è essenziale. Lo standard C++ permette a
 signed, un byte come 195 potrebbe apparire come un numero negativo. La
 conversione lo riporta esplicitamente nel range desiderato `0..255`.
 
-:::{figure} figure/1-encode.svg
+:::{figure} figure/milestone-1/encode.svg
 :alt: Per é il vettore inizialmente vuoto contiene 195 dopo la prima iterazione e 195, 169 dopo la seconda.
 
 `reserve` prepara lo spazio. È `push_back` ad aggiungere un elemento a ogni passaggio.
@@ -311,7 +311,7 @@ Seguiamo il percorso inverso, facendo attenzione all'ordine dei controlli.
 Quando tutti i byte UTF-8 sono di nuovo contigui, il terminale può interpretarli
 come testo e mostrare nuovamente `é`, `你` o `🙂`.
 
-:::{figure} figure/1-decode.svg
+:::{figure} figure/milestone-1/decode.svg
 :alt: La sequenza 65, 256, 66 arriva al controllo di decode. 65 viene copiato, 256 genera un'eccezione e 66 non viene letto.
 
 Il controllo avviene prima della conversione in byte. L'eccezione interrompe il ciclo e il chiamante non riceve un testo parziale.
@@ -369,7 +369,7 @@ Testo ricostruito: naïve café 你好 🙂
 Round trip byte-per-byte: OK
 ```
 
-:::{figure} figure/1-demo.svg
+:::{figure} figure/milestone-1/demo.svg
 :alt: naïve usa 6 byte, café 5, i due caratteri cinesi 6 e l'emoji 4. I tre spazi aggiungono un byte ciascuno, per un totale di 24.
 
 Ogni casella rappresenta una posizione nella stringa. Anche gli spazi entrano nel conteggio.
@@ -449,7 +449,7 @@ Il `\0` è il byte zero. Alcune API C tradizionali lo interpretano come fine
 di una stringa. La costruzione con lunghezza esplicita conserva anche ciò
 che segue il byte zero.
 
-:::{figure} figure/1-zero.svg
+:::{figure} figure/milestone-1/zero.svg
 :alt: Il costruttore che si ferma al primo zero legge solo A. Passando la lunghezza 3 si conservano A, zero e B.
 
 Per testare il tokenizer passiamo una stringa di lunghezza tre. Il vettore atteso contiene `65, 0, 66`.
