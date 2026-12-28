@@ -23,8 +23,8 @@ project:
               children:
                 - file: lezione-01.md
                   title: Lezione 1 · Intelligenza artificiale, machine learning e deep learning
-                - title: Lezione 2 · Che cos'è un modello e cosa significa apprendere
-                  children: []
+                - file: lezione-02.md
+                  title: Lezione 2 · Che cos'è un modello e cosa significa apprendere
                 - title: Lezione 3 · Dati, esempi e obiettivi
                   children: []
                 - title: Lezione 4 · Apprendimento supervisionato, non supervisionato e auto-supervisionato

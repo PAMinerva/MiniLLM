@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="528" viewBox="0 0 600 330"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42" text-anchor="middle">
+  <title id="titolo">Il museo anticipa l’apertura di un’ora</title>
+  <desc id="descrizione">A sinistra l’avviso originale dice «Il museo apre alle nove». A destra l’avviso aggiornato dice «Il museo apre alle otto». Gli orologi mostrano il cambiamento.</desc>
+  <rect width="600" height="330" rx="14" fill="#fcf9f1"/>
+  <defs>
+    <g id="avviso">
+      <rect x="-134" y="21" width="274" height="297" rx="12" fill="#e1dccd"/>
+      <rect x="-137" y="17" width="274" height="296" rx="12" fill="#fffefa" stroke="#cec9bd" stroke-width="1.6"/>
+      <path d="M-137 72V29Q-137 17 -125 17H125Q137 17 137 29V72Z" fill="#e9f1f2"/>
+      <path d="M-137 72H137" stroke="#b7c8ca" stroke-width="1.7"/>
+      <g transform="translate(0 150)" stroke="#315361" stroke-linecap="round">
+        <circle r="60" stroke-width="3.5" fill="#fff"/>
+        <g fill="none" stroke-width="3">
+          <path d="M0 -51V-45 M0 45V51 M-51 0H-45 M45 0H51"/>
+          <path d="M0 -51V-47 M0 47V51 M-51 0H-47 M47 0H51" transform="rotate(30)"/>
+          <path d="M0 -51V-47 M0 47V51 M-51 0H-47 M47 0H51" transform="rotate(60)"/>
+        </g>
+        <path d="M0 0V-39" stroke-width="5"/>
+      </g>
+      <text y="247" font-size="29">Il museo apre</text>
+      <text x="-46" y="291" font-size="29">alle</text>
+    </g>
+  </defs>
+  <g id="originale" transform="translate(151 0)">
+    <use href="#avviso"/>
+    <text y="54" font-size="26" font-weight="700">Prima</text>
+    <path d="M0 150H-29" stroke="#09633b" stroke-width="8" stroke-linecap="round"/>
+    <circle cy="150" r="6" fill="#09633b"/>
+    <rect x="-10" y="258" width="106" height="44" rx="7" fill="#d6f2e0"/>
+    <text x="43" y="291" font-size="29" font-weight="700" fill="#09633b">nove.</text>
+  </g>
+  <g id="aggiornato" transform="translate(446 0)">
+    <use href="#avviso"/>
+    <text y="54" font-size="26" font-weight="700">Ora</text>
+    <path d="M0 150L-25 164.5" stroke="#963908" stroke-width="8" stroke-linecap="round"/>
+    <circle cy="150" r="6" fill="#963908"/>
+    <rect x="-10" y="258" width="106" height="44" rx="7" fill="#ffe3bf"/>
+    <text x="43" y="291" font-size="29" font-weight="700" fill="#963908">otto.</text>
+  </g>
+</svg>

@@ -10,7 +10,7 @@ site:
 
 Nella [presentazione del corso](#parte-1) ci siamo proposti di costruire
 un suggeritore di parole simile a quello della tastiera del telefono.
-Per farlo dovremo scrivere un **programma**, cioè una serie di istruzioni
+Il nostro suggeritore sarà un **programma**, cioè una serie di istruzioni
 che il computer eseguirà. Ma se siamo noi a dirgli che cosa fare,
 **che cosa gli resta da imparare?**
 
@@ -20,8 +20,13 @@ che il computer la scelga in base ad alcuni esempi. Vedremo in che
 senso il secondo suggeritore impara e che cosa ha in comune con le
 reti neurali che useremo per costruire MiniLLM.
 
-Per questa prima lezione bastano carta e penna. Non occorre saper
-programmare né aver già studiato l'intelligenza artificiale.
+Per ora saremo noi a eseguire, con carta e penna, le istruzioni dei
+due suggeritori. Più avanti scriveremo le istruzioni del secondo
+suggeritore in Python, un linguaggio di programmazione. A quel punto
+sarà il computer a eseguirle.
+
+Per questa prima lezione non occorre saper programmare né aver già
+studiato l'intelligenza artificiale.
 
 (l01-messaggio)=
 ## La parola che manca
@@ -481,8 +486,11 @@ Nella prossima lezione cambieremo soltanto l'orario di apertura del
 museo e rifaremo i conteggi. Lasceremo invariati sia il messaggio
 sulla biblioteca sia le istruzioni dei due suggeritori.
 
+Ci interessa soprattutto il secondo suggeritore, il programma che
+usa la tabella per scegliere la parola da proporre.
+
 **Può cambiare la parola suggerita anche se il programma rimane
 esattamente lo stesso?**
 
 Rispondere a questa domanda ci aiuterà a capire che cos'è un
-*modello linguistico* e quale ruolo svolge all'interno di un programma.
+*modello linguistico* e come lo usa il secondo suggeritore.

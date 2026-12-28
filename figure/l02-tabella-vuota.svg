@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="678" viewBox="0 0 640 452"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42" text-anchor="middle">
+  <title id="titolo">La stessa struttura per due diverse parole di partenza</title>
+  <desc id="descrizione">La tabella vuota Dopo [ultima parola] ha due colonne, Parola e Occorrenze. Negli avvisi aggiornati, dopo «alle» troviamo «otto» due volte e «nove» una volta. Dopo «apre» troviamo «alle» tre volte.</desc>
+  <rect width="640" height="452" rx="14" fill="#fcf9f1"/>
+  <defs>
+    <g id="intestazioni">
+      <path d="M12 101V65Q12 59 18 59H278Q284 59 284 65V101Z" fill="#e9f1f2"/>
+      <path d="M12 101H284" stroke="#64818b" stroke-width="1.6"/>
+      <text x="66" y="88" font-size="22" font-weight="700">Parola</text>
+      <text x="202" y="88" font-size="22" font-weight="700">Occorrenze</text>
+    </g>
+    <g id="foglio">
+      <path d="M5 5H300V147L277 170H5Z" fill="#e1dccd"/>
+      <path d="M1 0H295V142L272 165H1Z" fill="#fffefa" stroke="#cec9bd" stroke-width="1.7"/>
+      <path d="M272 165V142H295Z" fill="#f3efe3" stroke="#cec9bd" stroke-linejoin="round" stroke-width="1.6"/>
+    </g>
+    <g id="tabella">
+      <rect x="12" y="59" width="272" height="84" rx="6" fill="#fff"/>
+      <use href="#intestazioni"/>
+      <g fill="none" stroke="#64818b" stroke-width="1.6">
+        <rect x="12" y="59" width="272" height="84" rx="6"/>
+        <path d="M120 59V143"/>
+      </g>
+    </g>
+  </defs>
+  <g id="struttura" transform="translate(134 14)">
+    <path d="M5 5H376V147L353 170H5Z" fill="#e1dccd"/>
+    <path d="M1 0H371V142L348 165H1Z" fill="#fffefa" stroke="#cec9bd" stroke-width="1.7"/>
+    <path d="M348 165V142H371Z" fill="#f3efe3" stroke="#cec9bd" stroke-linejoin="round" stroke-width="1.6"/>
+    <text x="186" y="39" font-size="26" font-weight="700" fill="#006962">Dopo [ultima parola]</text>
+    <use href="#tabella" x="38"/>
+  </g>
+  <g id="esempi" stroke="#425e69" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M320 184V199 M160 226V211Q160 199 172 199H468Q480 199 480 211V226"/>
+    <path d="M152 218 160 226 168 218 M472 218 480 226 488 218"/>
+  </g>
+  <g id="dopo-alle" transform="translate(12 235)" font-size="26" font-weight="700">
+    <path d="M5 5H300V189L277 212H5Z" fill="#e1dccd"/>
+    <path d="M1 0H295V184L272 207H1Z" fill="#fffefa" stroke="#cec9bd" stroke-width="1.7"/>
+    <path d="M272 207V184H295Z" fill="#f3efe3" stroke="#cec9bd" stroke-linejoin="round" stroke-width="1.6"/>
+    <text x="148" y="39" fill="#006962">Dopo «alle»</text>
+    <rect x="12" y="59" width="272" height="126" rx="6" fill="#fff"/>
+    <use href="#intestazioni"/>
+    <g fill="none" stroke="#64818b" stroke-width="1.6">
+      <rect x="12" y="59" width="272" height="126" rx="6"/>
+      <path d="M120 59V185 M12 143H284"/>
+    </g>
+    <g fill="#963908">
+      <text x="66" y="131">otto</text>
+      <text x="202" y="131">2</text>
+    </g>
+    <g fill="#09633b">
+      <text x="66" y="173">nove</text>
+      <text x="202" y="173">1</text>
+    </g>
+  </g>
+  <g id="dopo-apre" transform="translate(332 235)" font-size="26" font-weight="700">
+    <use href="#foglio"/>
+    <text x="148" y="39" fill="#006962">Dopo «apre»</text>
+    <use href="#tabella"/>
+    <g fill="#006962">
+      <text x="66" y="131">alle</text>
+      <text x="202" y="131">3</text>
+    </g>
+  </g>
+</svg>

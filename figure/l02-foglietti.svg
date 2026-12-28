@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 600 300"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42" text-anchor="middle">
+  <title id="titolo">I due foglietti prima di rifare i conti</title>
+  <desc id="descrizione">Entrambi i foglietti contengono una tabella intitolata Dopo «alle». Sul foglietto «Avvisi originali» si legge 1 accanto a «otto» e 2 accanto a «nove». Sul foglietto «Avvisi aggiornati» la colonna Occorrenze è ancora vuota.</desc>
+  <rect width="600" height="300" rx="14" fill="#fcf9f1"/>
+  <defs>
+    <g id="foglietto">
+      <path d="M5 4H282V241L253 270H5Z" fill="#e1dccd"/>
+      <path d="M1 0H278V237L249 266H1Z" fill="#fffefa" stroke="#cec9bd" stroke-width="1.6"/>
+      <path d="M249 266V237H278Z" fill="#f3efe3" stroke="#cec9bd" stroke-linejoin="round" stroke-width="1.6"/>
+      <path d="M2 57H277 M2 98H277" stroke="#c8dce2" stroke-width="1.4"/>
+      <text x="140" y="87" font-size="24" font-weight="700" fill="#006962">Dopo «alle»</text>
+      <rect x="11" y="110" width="257" height="123" rx="6" fill="#fff"/>
+      <path d="M11 151V116Q11 110 17 110H262Q268 110 268 116V151Z" fill="#e9f1f2"/>
+      <path d="M17 110H262Q268 110 268 116V227Q268 233 262 233H17Q11 233 11 227V116Q11 110 17 110Z
+               M11 151H268 M11 192H268 M111 110V233" stroke="#64818b" stroke-width="1.6" fill="none"/>
+      <g font-size="21.5" font-weight="700">
+        <text x="61" y="139">Parola</text>
+        <text x="189.5" y="139">Occorrenze</text>
+      </g>
+      <g font-size="26" font-weight="700">
+        <text x="61" y="181" fill="#963908">otto</text>
+        <text x="61" y="222" fill="#09633b">nove</text>
+      </g>
+    </g>
+  </defs>
+  <g id="originali" transform="translate(11 14)">
+    <use href="#foglietto"/>
+    <text x="140" y="39" font-size="24" font-weight="700">Avvisi originali</text>
+    <g font-size="26" font-weight="700">
+      <text x="190" y="181" fill="#963908">1</text>
+      <text x="190" y="222" fill="#09633b">2</text>
+    </g>
+  </g>
+  <g id="aggiornati" transform="translate(307 14)">
+    <use href="#foglietto"/>
+    <text x="140" y="39" font-size="24" font-weight="700">Avvisi aggiornati</text>
+    <path d="M152 183H228 M152 224H228" stroke="#b7c8ca" stroke-width="1.5" stroke-dasharray="4 4"/>
+  </g>
+</svg>

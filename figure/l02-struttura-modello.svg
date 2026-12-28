@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="849" viewBox="0 0 640 566"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42" text-anchor="middle">
+  <title id="titolo">Come si riempie la tabella un avviso alla volta</title>
+  <desc id="descrizione">Dopo il primo avviso la tabella ha una riga, otto con 1 occorrenza. Dopo il secondo avviso il conteggio di otto sale a 2. Il terzo avviso aggiunge la riga nove con 1 occorrenza. Le parole e i loro conteggi sono le informazioni apprese.</desc>
+  <rect width="640" height="566" rx="14" fill="#fcf9f1"/>
+  <defs>
+    <g id="avviso">
+      <rect x="14" y="0" width="224" height="92" rx="9" stroke="#b7c8ca" stroke-width="1.7" fill="#fff"/>
+      <text x="142" y="73" font-size="24" text-anchor="end">apre alle</text>
+      <path d="M248 46H275 M267 38 275 46 267 54" fill="none" stroke="#425e69" stroke-width="3.3"
+            stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="alle-otto">
+      <use href="#avviso"/>
+      <rect x="148" y="46" width="79" height="36" rx="6" fill="#ffe3bf"/>
+      <text x="187" y="73" font-size="24" font-weight="700" fill="#963908">otto.</text>
+    </g>
+    <g id="intestazioni">
+      <path d="M287 44V6Q287 0 293 0H617Q623 0 623 6V44Z" fill="#e9f1f2"/>
+      <path d="M287 44H623" fill="none" stroke="#64818b" stroke-width="1.6"/>
+      <g font-size="23" font-weight="700">
+        <text x="354" y="31">Parola</text>
+        <text x="522" y="31">Occorrenze</text>
+      </g>
+    </g>
+    <g id="tabella-una-riga">
+      <rect x="287" width="336" height="92" rx="6" fill="#fff"/>
+      <use href="#intestazioni"/>
+      <g fill="none" stroke="#64818b" stroke-width="1.7">
+        <rect x="287" width="336" height="92" rx="6"/>
+        <path d="M421 0V92"/>
+      </g>
+    </g>
+    <path id="passo" d="M455 0V32 M447 24 455 32 463 24" fill="none" stroke="#425e69"
+          stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <g font-size="24" font-weight="700">
+    <text x="126" y="37">Avvisi aggiornati</text>
+    <text x="455" y="37" fill="#006962">Dopo «alle»</text>
+  </g>
+  <g id="scuola" transform="translate(0 58)">
+    <use href="#alle-otto"/>
+    <text x="126" y="36" font-size="24">La scuola</text>
+    <use href="#tabella-una-riga"/>
+    <path d="M289 46H419V90H293Q289 90 289 86Z M423 46H621V86Q621 90 617 90H423Z" fill="#ffe3bf"/>
+    <g font-size="26" fill="#963908" font-weight="700">
+      <text x="354" y="77">otto</text>
+      <text x="522" y="77">1</text>
+    </g>
+  </g>
+  <use href="#passo" y="162"/>
+  <g id="museo" transform="translate(0 206)">
+    <use href="#alle-otto"/>
+    <text x="126" y="36" font-size="24">Il museo</text>
+    <use href="#tabella-una-riga"/>
+    <path d="M423 46H621V86Q621 90 617 90H423Z" fill="#ffe3bf"/>
+    <g font-size="26" font-weight="700">
+      <text x="354" y="77">otto</text>
+      <text x="522" y="77" fill="#963908">2</text>
+    </g>
+  </g>
+  <use href="#passo" y="310"/>
+  <g id="piscina" transform="translate(0 354)">
+    <g transform="translate(0 48)">
+      <use href="#avviso"/>
+      <text x="126" y="36" font-size="24">La piscina</text>
+      <rect x="148" y="46" width="79" height="36" rx="6" fill="#d6f2e0"/>
+      <text x="187" y="73" font-size="24" font-weight="700" fill="#09633b">nove.</text>
+    </g>
+    <rect x="287" width="336" height="140" rx="6" fill="#fff"/>
+    <use href="#intestazioni"/>
+    <path d="M289 94H419V138H293Q289 138 289 134Z M423 94H621V134Q621 138 617 138H423Z" fill="#d6f2e0"/>
+    <g fill="none" stroke="#64818b" stroke-width="1.7">
+      <rect x="287" width="336" height="140" rx="6"/>
+      <path d="M421 0V140 M287 92H623"/>
+    </g>
+    <g id="informazioni-apprese" font-size="26" font-weight="700">
+      <g id="otto">
+        <text x="354" y="77">otto</text>
+        <text x="522" y="77">2</text>
+      </g>
+      <g id="nove" fill="#09633b">
+        <text x="354" y="125">nove</text>
+        <text x="522" y="125">1</text>
+      </g>
+      <path d="M294 150V157H616V150 M455 157V169" fill="none" stroke="#006962" stroke-width="2.6"
+            stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="455" y="194" font-size="23" fill="#00615a">Informazioni apprese</text>
+    </g>
+  </g>
+</svg>

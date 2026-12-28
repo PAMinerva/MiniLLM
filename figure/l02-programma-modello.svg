@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1080" viewBox="0 0 600 675"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42" text-anchor="middle">
+  <title id="titolo">Le due funzioni principali del secondo suggeritore</title>
+  <desc id="descrizione">Il secondo suggeritore è un unico programma Python. La funzione di addestramento compila la tabella Dopo «alle» usando i tre avvisi aggiornati. La funzione di previsione consulta la tabella per completare «La biblioteca apre alle…». Propone «otto» perché compare due volte e «nove» una volta.</desc>
+  <rect width="600" height="675" rx="14" fill="#fcf9f1"/>
+  <g id="programma">
+    <text x="300" y="37" font-size="29" font-weight="700">Il secondo suggeritore</text>
+    <text x="300" y="70" font-size="22">Un programma Python con due funzioni principali</text>
+  </g>
+  <defs>
+    <g id="destra" stroke="#425e69" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M0 0H44 M36 -8 44 0 36 8"/>
+    </g>
+    <g id="giu" stroke="#425e69" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M0 0V30 M-8 22 0 30 8 22"/>
+    </g>
+  </defs>
+  <g id="addestramento" transform="translate(0 35)">
+    <rect x="14" y="57" width="247" height="135" rx="11" fill="#fff" stroke="#9eb5bb" stroke-width="1.7"/>
+    <text x="137" y="93" font-size="23" font-weight="700">Avvisi aggiornati</text>
+    <g stroke="#64818b" stroke-width="2" fill="#fffefa" stroke-linejoin="round">
+      <path id="carta" d="M45 106H83L94 117V173H45Z M83 106V117H94"/>
+      <use href="#carta" x="68"/><use href="#carta" x="136"/>
+    </g>
+    <g fill="none" stroke-width="3" stroke-linecap="round">
+      <path d="M55 127H82 M55 138H82 M123 127H150 M123 138H150 M191 127H218 M191 138H218" stroke="#9eb5bb"/>
+      <path d="M55 154H82 M123 154H150" stroke="#a3420d"/>
+      <path d="M191 154H218" stroke="#09633b"/>
+    </g>
+    <use href="#destra" x="272" y="124"/>
+    <rect x="326" y="57" width="260" height="135" rx="11" fill="#142f42"/>
+    <g font-size="23" fill="#fff">
+      <text x="456" y="86" font-weight="700">La funzione di</text>
+      <text x="456" y="113" font-weight="700">addestramento</text>
+      <text x="456" y="146">conta le parole</text>
+      <text x="456" y="174">che seguono «alle».</text>
+    </g>
+    <use href="#giu" x="456" y="200"/>
+  </g>
+  <g id="modello" transform="translate(0 35)">
+    <rect x="16" y="239" width="570" height="119" rx="12" fill="#d4eee5" stroke="#75aaa0" stroke-width="1.7"/>
+    <text x="147" y="290" font-size="28" font-weight="700" fill="#00615a">Il modello</text>
+    <text x="147" y="326" font-size="24">Dopo «alle»</text>
+    <g font-size="26" font-weight="700">
+      <rect x="291" y="252" width="279" height="93" rx="8" fill="#fff" stroke="#75aaa0" stroke-width="1.6"/>
+      <path d="M291 298H570 M431 252V345" stroke="#b7c8ca" stroke-width="1.7"/>
+      <text x="360" y="285" fill="#963908">otto</text>
+      <text x="500" y="285" fill="#963908">2 volte</text>
+      <text x="360" y="331" fill="#09633b">nove</text>
+      <text x="500" y="331" fill="#09633b">1 volta</text>
+    </g>
+  </g>
+  <g id="previsione" transform="translate(0 35)">
+    <use href="#giu" x="456" y="366"/>
+    <path d="M26 419H249Q261 419 261 431V524Q261 536 249 536H98L73 552 77 536H26Q14 536 14 524V431Q14 419 26 419Z"
+          fill="#fff" stroke="#9eb5bb" stroke-width="1.7" stroke-linejoin="round"/>
+    <text x="137" y="453" font-size="24" font-weight="700">Il messaggio</text>
+    <text x="137" y="489" font-size="24">La biblioteca</text>
+    <text x="137" y="519" font-size="24">apre <tspan fill="#006962" font-weight="700">alle</tspan>…</text>
+    <use href="#destra" x="272" y="477"/>
+    <rect x="326" y="405" width="260" height="135" rx="11" fill="#142f42"/>
+    <g font-size="23" fill="#fff">
+      <text x="456" y="434" font-weight="700">La funzione di</text>
+      <text x="456" y="461" font-weight="700">previsione</text>
+      <text x="456" y="494">sceglie la parola</text>
+      <text x="456" y="522">più frequente.</text>
+    </g>
+    <use href="#giu" x="456" y="547"/>
+    <text x="298" y="613" font-size="24" text-anchor="end" font-weight="700">Suggerimento</text>
+    <rect x="326" y="584" width="260" height="42" rx="9" fill="#ffe3bf"/>
+    <text x="456" y="614" font-size="28" font-weight="700" fill="#963908">otto</text>
+  </g>
+</svg>

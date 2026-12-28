@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="678" viewBox="0 0 640 452"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42" text-anchor="middle">
+  <title id="titolo">Due versioni della tabella Dopo «alle»</title>
+  <desc id="descrizione">La scuola apre alle otto e la piscina alle nove in entrambe le raccolte. Il museo apre alle nove negli avvisi originali e alle otto in quelli aggiornati. Sul foglietto Avvisi originali i conteggi sono 1 per «otto» e 2 per «nove». Sul foglietto Avvisi aggiornati sono 2 per «otto» e 1 per «nove».</desc>
+  <rect width="640" height="452" rx="14" fill="#fcf9f1"/>
+  <defs>
+    <g id="avvisi" font-size="21.5">
+      <g text-anchor="end">
+        <text x="209" y="35">La scuola apre alle</text>
+        <text x="209" y="74">Il museo apre alle</text>
+        <text x="209" y="113">La piscina apre alle</text>
+      </g>
+      <text x="247" y="35">otto.</text>
+      <text x="247" y="113">nove.</text>
+      <path d="M150 128V157 M141 148 150 157 159 148" fill="none" stroke="#425e69"
+            stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="foglietto" transform="translate(0 169)">
+      <path d="M5 4H303V242L276 270H5Z" fill="#e1dccd"/>
+      <path d="M1 0H299V238L271 266H1Z" fill="#fffefa" stroke="#cec9bd" stroke-width="1.7"/>
+      <path d="M271 266V238H299Z" fill="#f3efe3" stroke="#cec9bd" stroke-linejoin="round" stroke-width="1.6"/>
+      <path d="M2 54H298 M2 98H298" stroke="#c8dce2" stroke-width="1.5"/>
+      <text x="150" y="86" font-size="25" font-weight="700" fill="#006962">Dopo «alle»</text>
+      <rect x="13" y="110" width="274" height="123" rx="6" fill="#fff"/>
+      <path d="M13 151V116Q13 110 19 110H281Q287 110 287 116V151Z" fill="#e9f1f2"/>
+      <path d="M121 153H285V190H121Z" fill="#ffe3bf"/>
+      <path d="M121 194H285V227Q285 231 281 231H121Z" fill="#d6f2e0"/>
+      <g stroke="#64818b" stroke-width="1.6" fill="none">
+        <rect x="13" y="110" width="274" height="123" rx="6"/>
+        <path d="M13 151H287 M13 192H287 M119 110V233"/>
+      </g>
+      <g font-size="22" font-weight="700">
+        <text x="66" y="139">Parola</text>
+        <text x="203" y="139">Occorrenze</text>
+      </g>
+      <g font-size="26" font-weight="700">
+        <text x="66" y="181" fill="#963908">otto</text>
+        <text x="66" y="222" fill="#09633b">nove</text>
+      </g>
+    </g>
+  </defs>
+  <path d="M320 16V125" stroke="#cec9bd" stroke-width="1.6"/>
+  <g id="originali" transform="translate(10 0)">
+    <use href="#avvisi"/>
+    <rect x="214" y="48" width="67" height="34" rx="6" fill="#d6f2e0"/>
+    <text x="247" y="74" font-size="21.5" font-weight="700" fill="#09633b">nove.</text>
+    <use href="#foglietto"/>
+    <text x="150" y="206" font-size="25" font-weight="700">Avvisi originali</text>
+    <g font-size="26" font-weight="700">
+      <text x="203" y="350" fill="#963908">1</text>
+      <text x="203" y="391" fill="#09633b">2</text>
+    </g>
+  </g>
+  <g id="aggiornati" transform="translate(330 0)">
+    <use href="#avvisi"/>
+    <rect x="214" y="48" width="67" height="34" rx="6" fill="#ffe3bf"/>
+    <text x="247" y="74" font-size="21.5" font-weight="700" fill="#963908">otto.</text>
+    <use href="#foglietto"/>
+    <text x="150" y="206" font-size="25" font-weight="700">Avvisi aggiornati</text>
+    <g font-size="26" font-weight="700">
+      <text x="203" y="350" fill="#963908">2</text>
+      <text x="203" y="391" fill="#09633b">1</text>
+    </g>
+  </g>
+</svg>

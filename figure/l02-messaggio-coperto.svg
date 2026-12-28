@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="840" viewBox="0 0 560 490"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42">
+  <title id="titolo">Come preparare il foglio degli appunti per la nuova prova</title>
+  <desc id="descrizione">In alto si legge «La biblioteca apre alle nove». In basso una striscia di carta gialla copre soltanto l’ultima parola del messaggio. Restano visibili «alle» sottolineato e le due istruzioni, compresa la parola «nove» nella prima.</desc>
+  <defs>
+    <g id="messaggio">
+      <text x="66" y="45" font-size="29">La biblioteca apre <tspan x="335" font-weight="700" fill="#006962">alle</tspan></text>
+      <path d="M334 50Q361 52 397 49" stroke="#006962" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <path d="M14 54H546" stroke="#c8dce2" stroke-width="1.4"/>
+      <circle cx="30" cy="41" r="7" fill="#f3efe3" stroke="#c1bdb3" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <rect width="560" height="490" rx="13" fill="#fcf9f1"/>
+  <g id="prima">
+    <text x="18" y="34" font-weight="700" font-size="25">Il messaggio della lezione 1</text>
+    <rect x="17" y="51" width="532" height="73" rx="6" fill="#e1dccd"/>
+    <rect x="13" y="47" width="534" height="72" rx="6" fill="#fffefa" stroke="#cec9bd" stroke-width="1.5"/>
+    <path d="M49 48V118" stroke="#e1a795" stroke-width="1.6"/>
+    <use href="#messaggio" y="47"/>
+    <path d="M405 65L501 62 503 96 403 98Z" fill="#d6f2e0"/>
+    <text x="413" y="92" font-size="29" font-weight="700" fill="#09633b">nove</text>
+  </g>
+  <g id="nuova-prova">
+    <text x="18" y="162" font-weight="700" font-size="25">Il foglio per la nuova prova</text>
+    <rect x="17" y="183" width="532" height="293" rx="6" fill="#e1dccd"/>
+    <rect x="13" y="179" width="534" height="292" rx="6" fill="#fffefa" stroke="#cec9bd" stroke-width="1.5"/>
+    <path d="M14 277H546 M14 321H546 M14 365H546 M14 409H546 M14 453H546" stroke="#c8dce2" stroke-width="1.4"/>
+    <path d="M49 180V470" stroke="#e1a795" stroke-width="1.6"/>
+    <circle cx="30" cy="396" r="7" fill="#f3efe3" stroke="#c1bdb3" stroke-width="1.5"/>
+    <use href="#messaggio" y="179"/>
+    <g id="copertura" transform="rotate(-3 455 213)">
+      <path d="M405 194H515V232L504 240H405Z" fill="#665225" opacity=".17"/>
+      <path d="M403 190H512V226L500 236H403Z" fill="#ffebaa" stroke="#ca9b45" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M500 236V226H512Z" fill="#fff7d9" stroke="#ca9b45" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+    <g id="istruzioni">
+      <g font-weight="700" font-size="25" fill="#006962">
+        <text x="66" y="268">Primo suggeritore</text>
+        <text x="66" y="356">Secondo suggeritore</text>
+      </g>
+      <g font-size="23">
+        <text x="66" y="312">Dopo «alle», suggerire sempre «nove».</text>
+        <text x="66" y="400">Suggerire la parola che negli avvisi</text>
+        <text x="66" y="444">segue più spesso «alle».</text>
+      </g>
+    </g>
+  </g>
+  <path d="M455 105V175 M445 165 455 175 465 165" stroke="#315361" stroke-width="3.5"
+        stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="456" viewBox="0 0 640 304"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42" text-anchor="middle">
+  <title id="titolo">La tabella compilata con gli avvisi aggiornati</title>
+  <desc id="descrizione">Sul foglietto degli avvisi aggiornati la tabella Dopo «alle» ha due colonne, Parola e Occorrenze. La prima riga riporta «otto» con 2 occorrenze, la seconda «nove» con 1.</desc>
+  <rect width="640" height="304" rx="14" fill="#fcf9f1"/>
+  <g id="foglio">
+    <path d="M57 19H591V269L567 293H57Z" fill="#e1dccd"/>
+    <path d="M53 14H587V264L563 288H53Z" fill="#fffefa" stroke="#cec9bd" stroke-width="1.8"/>
+    <path d="M563 288V264H587Z" fill="#f3efe3" stroke="#cec9bd" stroke-linejoin="round" stroke-width="1.7"/>
+    <text x="320" y="52" font-size="29" font-weight="700">Avvisi aggiornati</text>
+    <path d="M54 68H586" stroke="#c8dce2" stroke-width="1.6"/>
+    <text x="320" y="107" fill="#006962" font-size="29" font-weight="700">Dopo «alle»</text>
+  </g>
+  <g id="tabella" font-weight="700">
+    <rect x="80" y="122" width="480" height="138" rx="6" fill="#fff"/>
+    <path d="M80 168V128Q80 122 86 122H554Q560 122 560 128V168Z" fill="#e9f1f2"/>
+    <g fill="none" stroke="#64818b" stroke-width="1.8">
+      <rect x="80" y="122" width="480" height="138" rx="6"/>
+      <path d="M80 168H560 M80 214H560 M320 122V260"/>
+    </g>
+    <g font-size="26">
+      <text x="200" y="154">Parola</text>
+      <text x="440" y="154">Occorrenze</text>
+    </g>
+    <g id="otto" font-size="28" fill="#963908">
+      <text x="200" y="201">otto</text>
+      <text x="440" y="201">2</text>
+    </g>
+    <g id="nove" font-size="28" fill="#09633b">
+      <text x="200" y="247">nove</text>
+      <text x="440" y="247">1</text>
+    </g>
+  </g>
+</svg>

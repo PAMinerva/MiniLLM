@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 600 300"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42">
+  <title id="titolo">Gli appunti della lezione 1 e i due foglietti per la nuova prova</title>
+  <desc id="descrizione">Sul foglio piegato a sinistra si vede ancora la tabella Dopo «alle», con una occorrenza di «otto» e due di «nove». Accanto ci sono due foglietti vuoti e una penna.</desc>
+  <defs>
+    <linearGradient id="bordo" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#dfdace"/>
+      <stop offset=".4" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fffefa"/>
+    </linearGradient>
+    <g id="foglietto">
+      <path d="M4 4H110V93L93 107H4Z" fill="#e1dccd"/>
+      <path d="M0 0H107V89L91 104H0Z" fill="#fffefa" stroke="#bdb8ac" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M91 104V89H107Z" fill="#f3efe3" stroke="#bdb8ac" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M1 22H106 M1 38H106" stroke="#c8dce2" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <rect width="600" height="300" rx="14" fill="#fcf9f1"/>
+  <g font-size="23" font-weight="700" text-anchor="middle">
+    <text x="171" y="35">Appunti della lezione 1</text>
+    <text x="466" y="35">Due foglietti vuoti</text>
+  </g>
+  <g id="foglio-piegato">
+    <g transform="rotate(-4 18 76)">
+      <rect x="22" y="81" width="308" height="210" rx="5" fill="#e1dccd"/>
+      <rect x="18" y="76" width="308" height="210" rx="5" fill="#efeade" stroke="#bbb5a9" stroke-width="1.5"/>
+      <path d="M19 266H325 M19 236H325" stroke="#c6d3d4" stroke-width="1.5"/>
+      <path d="M44 76V285" stroke="#dfb9aa" stroke-width="1.5"/>
+      <circle cx="30" cy="266" r="5" fill="#fcf9f1" stroke="#c1bdb3" stroke-width="1.4"/>
+    </g>
+    <path d="M18 77L327 55V243Q327 248 322 248H23Z" fill="#8d8370" opacity=".19"/>
+    <path d="M12 69L316 53Q321 53 321 59V237Q321 243 315 243H18Q12 243 12 237Z"
+          fill="#fffefa" stroke="#bdb8ac" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M12 69L316 53Q321 53 321 59V68L12 83Z" fill="url(#bordo)"/>
+    <path d="M12 69L316 53Q321 53 321 59" stroke="#a9a394" stroke-width="1.7" fill="none"/>
+    <path d="M13 109H320" stroke="#c8dce2" stroke-width="1.4"/>
+    <path d="M37 69V242" stroke="#e1a795" stroke-width="1.6"/>
+    <g fill="#e8e3d8" stroke="#c1bdb3" stroke-width="1.3">
+      <circle cx="24" cy="98" r="5"/><circle cx="24" cy="220" r="5"/>
+    </g>
+  </g>
+  <g id="conteggi" font-weight="700">
+    <text x="47" y="101" font-size="23" fill="#006962">Dopo «alle»</text>
+    <rect x="47" y="117" width="263" height="115" rx="5" fill="#fff"/>
+    <path d="M47 154V122Q47 117 52 117H305Q310 117 310 122V154Z" fill="#e9f1f2"/>
+    <g stroke="#527180" stroke-width="1.5" fill="none">
+      <rect x="47" y="117" width="263" height="115" rx="5"/>
+      <path d="M47 154H310 M47 193H310 M150 117V232"/>
+    </g>
+    <g text-anchor="middle" font-size="22">
+      <text x="98" y="143">Parola</text><text x="230" y="143">Occorrenze</text>
+      <g font-size="25" fill="#963908">
+        <text x="98" y="182">otto</text><text x="230" y="182">1</text>
+      </g>
+      <g font-size="25" fill="#09633b">
+        <text x="98" y="221">nove</text><text x="230" y="221">2</text>
+      </g>
+    </g>
+  </g>
+  <g id="foglietti-vuoti">
+    <use href="#foglietto" transform="translate(346 80) rotate(-5 53 52)"/>
+    <use href="#foglietto" transform="translate(472 80) rotate(5 53 52)"/>
+  </g>
+  <g id="penna" transform="translate(361 232) rotate(-4 102 0)">
+    <path d="M1 4L29 -6H193Q207 -6 207 4T193 14H29Z" fill="#e1dccd"/>
+    <path d="M1 0L28 -9V9Z" fill="#d2e0e2" stroke="#315361" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M1 0L8 -2V2Z" fill="#142f42" stroke="#142f42" stroke-width="2.4" stroke-linejoin="round"/>
+    <rect x="24" y="-10" width="176" height="20" rx="4" fill="#006962"/>
+    <path d="M31 -5H143" stroke="#75aaa0" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="150" y="-11" width="57" height="22" rx="6" fill="#142f42"/>
+    <path d="M151 -11V11" stroke="#b7c8ca" stroke-width="3"/>
+    <path d="M198 -9V-15H158" stroke="#315361" stroke-width="3.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

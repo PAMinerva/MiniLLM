@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="456" viewBox="0 0 600 285"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42" text-anchor="middle">
+  <title id="titolo">I tre avvisi aggiornati e i nuovi conteggi</title>
+  <desc id="descrizione">Dopo «alle» la scuola e il museo riportano «otto». Una parentesi unisce le due occorrenze. La piscina riporta «nove», che compare una volta.</desc>
+  <rect width="600" height="285" rx="14" fill="#fcf9f1"/>
+  <text x="202" y="40" font-weight="700" font-size="25">Avvisi aggiornati</text>
+  <text x="511" y="40" font-weight="700" font-size="23">Occorrenze</text>
+  <g stroke="#b7c8ca" stroke-width="1.6" fill="#fff">
+    <rect x="14" y="60" width="378" height="59" rx="8"/>
+    <rect x="14" y="132" width="378" height="59" rx="8"/>
+    <rect x="14" y="204" width="378" height="59" rx="8"/>
+  </g>
+  <g font-size="25" text-anchor="end">
+    <text x="277" y="98">La scuola apre alle</text>
+    <text x="277" y="170">Il museo apre alle</text>
+    <text x="277" y="242">La piscina apre alle</text>
+  </g>
+  <g id="otto">
+    <rect x="286" y="69" width="96" height="41" rx="7" fill="#ffe3bf"/>
+    <rect x="286" y="141" width="96" height="41" rx="7" fill="#ffe3bf"/>
+    <rect x="450" y="97" width="129" height="57" rx="10" fill="#ffe3bf"/>
+    <path d="M398 89.5H406Q419 89.5 419 102.5V148.5Q419 161.5 406 161.5H398
+             M419 125.5H442 M434 117.5 442 125.5 434 133.5"
+          fill="none" stroke="#a3420d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-size="26" font-weight="700" fill="#963908">
+      <text x="334" y="98">otto.</text><text x="334" y="170">otto.</text>
+      <text x="514" y="135">2 volte</text>
+    </g>
+  </g>
+  <g id="nove">
+    <rect x="286" y="213" width="96" height="41" rx="7" fill="#d6f2e0"/>
+    <rect x="450" y="205" width="129" height="57" rx="10" fill="#d6f2e0"/>
+    <path d="M398 233.5H442 M434 225.5 442 233.5 434 241.5"
+          fill="none" stroke="#09633b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-size="26" font-weight="700" fill="#09633b">
+      <text x="334" y="242">nove.</text>
+      <text x="514" y="243">1 volta</text>
+    </g>
+  </g>
+</svg>

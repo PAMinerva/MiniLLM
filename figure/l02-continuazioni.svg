@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 640 240"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42" text-anchor="middle">
+  <title id="titolo">Le continuazioni di «alle» nei tre avvisi aggiornati</title>
+  <desc id="descrizione">Dall’ultima parola digitata, «alle», partono due frecce. Una porta a «otto», che segue «alle» due volte. L’altra porta a «nove», che segue «alle» una volta.</desc>
+  <rect width="640" height="240" rx="14" fill="#fcf9f1"/>
+  <g font-size="24" font-weight="700">
+    <text x="113" y="40">Ultima parola</text>
+    <text x="464" y="40">Possibili continuazioni</text>
+  </g>
+  <g id="ultima-parola">
+    <rect x="34" y="104" width="158" height="78" rx="12" fill="#006962"/>
+    <text x="113" y="155" font-size="36" font-weight="700" fill="#fff">alle</text>
+  </g>
+  <g id="collegamenti" stroke="#425e69" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M193 143H247 M247 143V110Q247 96 261 96H303 M294 87L303 96 294 105"/>
+    <path d="M247 143V176Q247 190 261 190H303 M294 181L303 190 294 199"/>
+    <circle cx="247" cy="143" r="4" fill="#425e69"/>
+  </g>
+  <g id="continuazioni">
+    <g id="otto" fill="#963908">
+      <rect x="315" y="62" width="299" height="68" rx="12" fill="#ffe3bf"/>
+      <path d="M459 72V120" stroke="#da9354" stroke-width="1.7"/>
+      <text x="387" y="107" font-size="31" font-weight="700">otto</text>
+      <text x="536" y="106" font-size="27">2 volte</text>
+    </g>
+    <g id="nove" fill="#09633b">
+      <rect x="315" y="156" width="299" height="68" rx="12" fill="#d6f2e0"/>
+      <path d="M459 166V214" stroke="#78b698" stroke-width="1.7"/>
+      <text x="387" y="201" font-size="31" font-weight="700">nove</text>
+      <text x="536" y="200" font-size="27">1 volta</text>
+    </g>
+  </g>
+</svg>

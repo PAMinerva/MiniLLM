@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="616" viewBox="0 0 600 385"
+     role="img" aria-labelledby="titolo descrizione" xml:lang="it"
+     font-family="DejaVu Sans,Arial,sans-serif" fill="#142f42" text-anchor="middle">
+  <title id="titolo">La stessa tabella, una o due proposte sulla tastiera</title>
+  <desc id="descrizione">Sul telefono a sinistra il programma mostra solo il suggerimento «otto». Sul telefono a destra, a parità di messaggio e di conteggi, sono disponibili accanto l’una all’altra le due parole «otto» e «nove».</desc>
+  <rect width="600" height="385" rx="14" fill="#fcf9f1"/>
+  <defs>
+    <g id="tasto">
+      <rect x="0" y="2" width="22" height="25" rx="4" fill="#a2b3b8"/>
+      <rect width="22" height="25" rx="4" fill="#fff"/>
+    </g>
+    <g id="schermo">
+      <rect width="280" height="314" rx="20" fill="#142f42"/>
+      <rect x="5" y="5" width="270" height="304" rx="16" fill="#fff"/>
+      <g font-size="26">
+        <text x="140" y="42">La biblioteca</text>
+        <text x="138" y="76">apre alle</text>
+      </g>
+      <path d="M197 52V81" stroke="#006962" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M5 98H275V293Q275 309 259 309H21Q5 309 5 293Z" fill="#dbe4e6"/>
+      <path d="M6 97H274 M6 166H274" stroke="#b7c8ca" stroke-width="1.5"/>
+      <g aria-hidden="true" font-size="16" fill="#315361">
+      <g transform="translate(12 176)">
+        <use href="#tasto" x="0"/><text x="11" y="19">Q</text>
+        <use href="#tasto" x="26"/><text x="37" y="19">W</text>
+        <use href="#tasto" x="52"/><text x="63" y="19">E</text>
+        <use href="#tasto" x="78"/><text x="89" y="19">R</text>
+        <use href="#tasto" x="104"/><text x="115" y="19">T</text>
+        <use href="#tasto" x="130"/><text x="141" y="19">Y</text>
+        <use href="#tasto" x="156"/><text x="167" y="19">U</text>
+        <use href="#tasto" x="182"/><text x="193" y="19">I</text>
+        <use href="#tasto" x="208"/><text x="219" y="19">O</text>
+        <use href="#tasto" x="234"/><text x="245" y="19">P</text>
+      </g>
+      <g transform="translate(25 208)">
+        <use href="#tasto" x="0"/><text x="11" y="19">A</text>
+        <use href="#tasto" x="26"/><text x="37" y="19">S</text>
+        <use href="#tasto" x="52"/><text x="63" y="19">D</text>
+        <use href="#tasto" x="78"/><text x="89" y="19">F</text>
+        <use href="#tasto" x="104"/><text x="115" y="19">G</text>
+        <use href="#tasto" x="130"/><text x="141" y="19">H</text>
+        <use href="#tasto" x="156"/><text x="167" y="19">J</text>
+        <use href="#tasto" x="182"/><text x="193" y="19">K</text>
+        <use href="#tasto" x="208"/><text x="219" y="19">L</text>
+      </g>
+      <g transform="translate(51 240)">
+        <use href="#tasto" x="0"/><text x="11" y="19">Z</text>
+        <use href="#tasto" x="26"/><text x="37" y="19">X</text>
+        <use href="#tasto" x="52"/><text x="63" y="19">C</text>
+        <use href="#tasto" x="78"/><text x="89" y="19">V</text>
+        <use href="#tasto" x="104"/><text x="115" y="19">B</text>
+        <use href="#tasto" x="130"/><text x="141" y="19">N</text>
+        <use href="#tasto" x="156"/><text x="167" y="19">M</text>
+      </g>
+        <rect x="12" y="240" width="33" height="26" rx="5" fill="#a9bdc2"/>
+        <rect x="235" y="240" width="33" height="26" rx="5" fill="#a9bdc2"/>
+        <path d="M20 253 28 245 36 253H32V260H24V253Z M243 253 249 246H262V260H249Z M251 250 257 256 M257 250 251 256"
+              fill="none" stroke="#315361" stroke-width="1.7" stroke-linejoin="round"/>
+        <rect x="12" y="272" width="46" height="25" rx="5" fill="#a9bdc2"/>
+        <rect x="222" y="272" width="46" height="25" rx="5" fill="#a9bdc2"/>
+        <text x="35" y="290">123</text>
+        <path d="M255 279V287H237L242 282 M237 287 242 292" stroke="#315361" stroke-width="2" fill="none" stroke-linejoin="round"/>
+        <rect x="65" y="274" width="150" height="25" rx="5" fill="#a2b3b8"/>
+        <rect x="65" y="272" width="150" height="25" rx="5" fill="#fff"/>
+      </g>
+    </g>
+    <g id="otto">
+      <rect x="-60" y="-24" width="120" height="48" rx="9" fill="#ffe3bf" stroke="#da9354" stroke-width="1.6"/>
+      <text y="10" font-size="29" font-weight="700" fill="#963908">otto</text>
+    </g>
+  </defs>
+  <g font-weight="700" font-size="24">
+    <text x="152" y="38">Un suggerimento</text>
+    <text x="448" y="38">Due suggerimenti</text>
+  </g>
+  <g id="una-parola" transform="translate(12 55)">
+    <use href="#schermo"/>
+    <use href="#otto" x="140" y="131"/>
+  </g>
+  <g id="due-alternative" transform="translate(308 55)">
+    <use href="#schermo"/>
+    <use href="#otto" x="76" y="131"/>
+    <rect x="144" y="107" width="120" height="48" rx="9" fill="#d6f2e0" stroke="#78b698" stroke-width="1.6"/>
+    <text x="204" y="141" font-size="29" font-weight="700" fill="#09633b">nove</text>
+  </g>
+</svg>
